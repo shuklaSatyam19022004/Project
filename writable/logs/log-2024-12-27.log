@@ -1,0 +1,370 @@
+CRITICAL - 2024-12-27 06:51:39 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: blogsDetail/call-center-bpo]
+in APPPATH\Controllers\Home.php on line 168.
+ 1 APPPATH\Controllers\Home.php(168): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 168)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogsDetail('call-center-bpo')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:51 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:51 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:52 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:52 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:54 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:54 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:55 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:55 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:56 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:56 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:57 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:12:57 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:13:01 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:13:01 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:13:02 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:13:02 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:13:03 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: resources/demos/style.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:13:03 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: assets/css/fontawesome.min.css]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:15:29 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:15:33 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: blogs]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:15:35 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: service/scheduling]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:15:36 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: service/dispatching]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:15:40 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-27 07:15:41 --> ErrorException: require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory
+[Method: GET, Route: /]
+in APPPATH\Controllers\Home.php on line 7.
+ 1 APPPATH\Controllers\Home.php(7): CodeIgniter\Debug\Exceptions->errorHandler(2, 'require(PHPMailer/src/PHPMailer.php): Failed to open stream: No such file or directory', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php', 7)
+ 2 APPPATH\Controllers\Home.php(7): require()
+ 3 SYSTEMPATH\Autoloader\Autoloader.php(317): include_once('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 4 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Controllers\\Home.php')
+ 5 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Home')
+ 6 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Home')
+ 7 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Home', true)
+ 8 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

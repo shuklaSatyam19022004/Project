@@ -1,0 +1,1879 @@
+CRITICAL - 2024-10-25 06:15:07 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/testimonial/index.php"
+[Method: GET, Route: admin/testimonial]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/testimonial/index.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/testimonial/index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(65): view('admin/testimonial/index', [...])
+ 4 APPPATH\Controllers\Admin\ManageTestimonial.php(16): App\Controllers\BaseController->adminFrontendLoad('testimonial/index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\ManageTestimonial->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\ManageTestimonial))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:15:09 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/testimonial/index.php"
+[Method: GET, Route: admin/testimonial]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/testimonial/index.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/testimonial/index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(65): view('admin/testimonial/index', [...])
+ 4 APPPATH\Controllers\Admin\ManageTestimonial.php(16): App\Controllers\BaseController->adminFrontendLoad('testimonial/index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\ManageTestimonial->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\ManageTestimonial))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:41:30 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:41:50 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:41:51 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:41:51 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:41:52 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:41:52 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:42:46 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:43:01 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:43:03 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:45:27 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:45:35 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:46:55 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:46:59 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:46:59 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:46:59 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:46:59 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:49:38 --> ParseError: syntax error, unexpected token "<", expecting end of file
+[Method: GET, Route: /]
+in APPPATH\Config\Routes.php on line 82.
+ 1 SYSTEMPATH\CodeIgniter.php(823): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 2 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:50:31 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:52:03 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:52:17 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 06:52:22 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 613.
+ 1 APPPATH\Views\home\index.php(613): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 613)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [])
+ 6 APPPATH\Controllers\Home.php(25): App\Controllers\BaseController->frontendLoad('index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:08:28 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 606.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 4 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 5 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:10:29 --> ParseError: syntax error, unexpected token "<"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 597.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:10:50 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 597.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 4 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 5 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:11:44 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 602.
+ 1 APPPATH\Views\home\index.php(602): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 602)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:12:35 --> ErrorException: Undefined variable $test
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 605.
+ 1 APPPATH\Views\home\index.php(605): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $test', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 605)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:18:21 --> ParseError: syntax error, unexpected token "?"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 616.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 4 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:19:39 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 602.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 4 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 5 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:20:15 --> ErrorException: Undefined variable $data
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 593.
+ 1 APPPATH\Views\home\index.php(593): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 593)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:20:53 --> TypeError: Cannot access offset of type string on string
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 602.
+ 1 SYSTEMPATH\View\View.php(234): include()
+ 2 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 3 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 4 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 5 APPPATH\Controllers\Home.php(27): App\Controllers\BaseController->frontendLoad('index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:26:11 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::getRowArray()
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 24.
+ 1 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:28:42 --> ParseError: syntax error, unexpected token "->"
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 25.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\TripWizard\\app\\Models\\HomeModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\HomeModel')
+ 3 APPPATH\Controllers\Home.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\HomeModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Home->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:28:46 --> ParseError: syntax error, unexpected token "->"
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 25.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\TripWizard\\app\\Models\\HomeModel.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\HomeModel')
+ 3 APPPATH\Controllers\Home.php(19): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\HomeModel')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Home->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:29:52 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::result()
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 24.
+ 1 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:30:06 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::result()
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 24.
+ 1 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:30:30 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Result::result()
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 25.
+ 1 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:32:21 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResult()
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 23.
+ 1 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:34:17 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::resultArray()
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 25.
+ 1 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:35:22 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::getResultArray()
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 25.
+ 1 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:38:09 --> ErrorException: Undefined variable $testf
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 593.
+ 1 APPPATH\Views\home\index.php(593): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testf', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 593)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:38:59 --> ParseError: Unmatched '}'
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 639.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 4 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:39:10 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 601.
+ 1 APPPATH\Views\home\index.php(601): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 601)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:39:53 --> ErrorException: Undefined array key "name"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 601.
+ 1 APPPATH\Views\home\index.php(601): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "name"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 601)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:56:34 --> ErrorException: Undefined variable $testimonials
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 569.
+ 1 APPPATH\Views\home\index.php(569): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testimonials', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 569)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 07:57:37 --> ErrorException: Undefined variable $testimonials
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 569.
+ 1 APPPATH\Views\home\index.php(569): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testimonials', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 569)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 09:18:00 --> ErrorException: Undefined variable $testimonials
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 569.
+ 1 APPPATH\Views\home\index.php(569): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $testimonials', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 569)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 09:24:27 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 599.
+ 1 APPPATH\Views\home\index.php(599): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 599)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 09:29:02 --> ErrorException: Undefined array key "file_1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 599.
+ 1 APPPATH\Views\home\index.php(599): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "file_1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 599)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 09:29:59 --> ErrorException: Undefined array key "file_1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 595.
+ 1 APPPATH\Views\home\index.php(595): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "file_1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 595)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 09:32:56 --> ErrorException: Undefined array key "description"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 608.
+ 1 APPPATH\Views\home\index.php(608): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "description"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 608)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(28): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 10:33:40 --> ErrorException: Undefined array key "text_2"
+[Method: GET, Route: admin/banner/edit-banner/1]
+in APPPATH\Views\admin\banner\edit.php on line 51.
+ 1 APPPATH\Views\admin\banner\edit.php(51): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text_2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\banner\\edit.php', 51)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\banner\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/banner/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/banner/edit', [...])
+ 6 APPPATH\Controllers\Admin\Banner.php(22): App\Controllers\BaseController->adminFrontendLoad('banner/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Banner->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Banner))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 10:47:27 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 61.
+ 1 APPPATH\Views\home\index.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(29): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 10:55:54 --> ErrorException: Undefined variable $data
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 61.
+ 1 APPPATH\Views\home\index.php(61): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 61)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(29): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 10:57:55 --> ErrorException: Undefined variable $data
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 62.
+ 1 APPPATH\Views\home\index.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 62)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(29): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 10:59:08 --> ErrorException: Undefined array key "image1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 62.
+ 1 APPPATH\Views\home\index.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 62)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(29): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 11:01:50 --> ErrorException: Undefined array key "text"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 24.
+ 1 APPPATH\Views\home\index.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 24)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(29): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 11:07:35 --> ErrorException: Undefined variable $data
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 62.
+ 1 APPPATH\Views\home\index.php(62): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 62)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(29): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:14:58 --> Error: Class "App\Controllers\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:15:38 --> Error: Class "App\Controllers\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:15:53 --> Error: Class "App\Models\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:16:37 --> Error: Class "App\Models\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:16:38 --> Error: Class "App\Models\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:16:38 --> Error: Class "App\Models\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:16:39 --> Error: Class "App\Models\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:16:39 --> Error: Class "App\Models\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:16:39 --> Error: Class "App\Models\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:16:39 --> Error: Class "App\Models\Admin\HomeModel" not found
+[Method: GET, Route: admin/home-page]
+in APPPATH\Controllers\Admin\Home.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:17:21 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/home-page]
+in APPPATH\Views\admin\home\index.php on line 29.
+ 1 APPPATH\Views\admin\home\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/index', [])
+ 6 APPPATH\Controllers\Admin\Home.php(16): App\Controllers\BaseController->adminFrontendLoad('Home/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:17:58 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/home-page]
+in APPPATH\Views\admin\home\index.php on line 31.
+ 1 APPPATH\Views\admin\home\index.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\index.php', 31)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/index', [])
+ 6 APPPATH\Controllers\Admin\Home.php(16): App\Controllers\BaseController->adminFrontendLoad('Home/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:18:40 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/home-page]
+in APPPATH\Views\admin\home\index.php on line 29.
+ 1 APPPATH\Views\admin\home\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/index', [])
+ 6 APPPATH\Controllers\Admin\Home.php(16): App\Controllers\BaseController->adminFrontendLoad('Home/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:20:15 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Controllers\Admin\Home.php on line 23.
+ 1 APPPATH\Controllers\Admin\Home.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 23)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:22:22 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Controllers\Admin\Home.php on line 23.
+ 1 APPPATH\Controllers\Admin\Home.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 23)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:26:48 --> BadMethodCallException: Call to undefined method App\Models\Admin\HomeModel::testimonialById
+[Method: GET, Route: admin/home/edit-home/1]
+in SYSTEMPATH\Model.php on line 932.
+ 1 APPPATH\Controllers\Admin\Home.php(19): CodeIgniter\Model->__call('testimonialById', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:27:24 --> BadMethodCallException: Call to undefined method App\Models\Admin\HomeModel::testimonialById
+[Method: GET, Route: admin/home/edit-home/1]
+in SYSTEMPATH\Model.php on line 932.
+ 1 APPPATH\Controllers\Admin\Home.php(19): CodeIgniter\Model->__call('testimonialById', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:22 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 32.
+ 1 APPPATH\Views\admin\home\edit.php(32): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 32)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:39 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:45 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:45 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:45 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:45 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:45 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:46 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:46 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:28:46 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:29:21 --> ErrorException: Undefined array key "image2"
+[Method: GET, Route: admin/home/edit-home/1]
+in APPPATH\Views\admin\home\edit.php on line 33.
+ 1 APPPATH\Views\admin\home\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\home\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Home/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Home/edit', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(20): App\Controllers\BaseController->adminFrontendLoad('Home/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:55:43 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:55:54 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:56:30 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 12:56:31 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:41 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:42 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:42 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:43 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:43 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:43 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:43 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:43 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:45 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:45 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:46 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:46 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:46 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:46 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:46 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:46 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:47 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:47 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:47 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:08:47 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:09:00 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:09:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:09:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:09:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:09:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:09:59 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:09:59 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:09:59 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:00 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:00 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:00 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:01 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:01 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:01 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:01 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:01 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:02 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:20 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:21 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:25 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:10:41 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:12:55 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:14 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:15 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:15 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:25 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:48 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:49 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:49 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:49 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:49 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:49 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:49 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:50 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:50 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:50 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:50 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:13:50 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:14:04 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:14:05 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:14:05 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:14:05 --> ErrorException: Undefined property: App\Controllers\Admin\Home::$testimonialModel
+[Method: POST, Route: admin/home/update]
+in APPPATH\Controllers\Admin\Home.php on line 38.
+ 1 APPPATH\Controllers\Admin\Home.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Home::$testimonialModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\Home.php', 38)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-25 13:26:06 --> ErrorException: Undefined variable $data
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 97.
+ 1 APPPATH\Views\home\index.php(97): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 97)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(30): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

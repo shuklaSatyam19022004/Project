@@ -1,0 +1,44 @@
+CRITICAL - 2024-11-20 06:19:04 --> ErrorException: Undefined variable $email
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 142.
+ 1 APPPATH\Controllers\Home.php(142): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $email', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Controllers\\Home.php', 142)
+ 2 APPPATH\Controllers\Home.php(125): App\Controllers\Home->sendemail('Rajiv')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-20 06:19:07 --> ErrorException: Undefined variable $email
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 142.
+ 1 APPPATH\Controllers\Home.php(142): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $email', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Controllers\\Home.php', 142)
+ 2 APPPATH\Controllers\Home.php(125): App\Controllers\Home->sendemail('Rajiv')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-20 06:19:14 --> ErrorException: Undefined variable $email
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 142.
+ 1 APPPATH\Controllers\Home.php(142): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $email', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Controllers\\Home.php', 142)
+ 2 APPPATH\Controllers\Home.php(125): App\Controllers\Home->sendemail('Rajiv')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-20 06:24:18 --> ErrorException: Undefined variable $email
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 139.
+ 1 APPPATH\Controllers\Home.php(139): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $email', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Controllers\\Home.php', 139)
+ 2 APPPATH\Controllers\Home.php(125): App\Controllers\Home->sendemail('emailtest')
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

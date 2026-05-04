@@ -1,0 +1,105 @@
+CRITICAL - 2024-12-20 05:46:35 --> ErrorException: Undefined variable $meta_description
+[Method: GET, Route: termsofuse]
+in APPPATH\Views\home\common\header.php on line 6.
+ 1 APPPATH\Views\home\common\header.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $meta_description', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+ 5 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [])
+ 6 APPPATH\Controllers\Home.php(278): App\Controllers\BaseController->frontendLoad('termsOfUse')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->termsofuse()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-20 05:49:06 --> ErrorException: Undefined variable $meta_description
+[Method: GET, Route: termsofuse]
+in APPPATH\Views\home\common\header.php on line 6.
+ 1 APPPATH\Views\home\common\header.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $meta_description', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+ 5 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [])
+ 6 APPPATH\Controllers\Home.php(297): App\Controllers\BaseController->frontendLoad('termsOfUse')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->termsofuse()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-20 05:49:07 --> ErrorException: Undefined variable $meta_description
+[Method: GET, Route: termsofuse]
+in APPPATH\Views\home\common\header.php on line 6.
+ 1 APPPATH\Views\home\common\header.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $meta_description', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+ 5 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [])
+ 6 APPPATH\Controllers\Home.php(297): App\Controllers\BaseController->frontendLoad('termsOfUse')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->termsofuse()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-20 05:49:08 --> ErrorException: Undefined variable $meta_description
+[Method: GET, Route: termsofuse]
+in APPPATH\Views\home\common\header.php on line 6.
+ 1 APPPATH\Views\home\common\header.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $meta_description', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+ 5 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [])
+ 6 APPPATH\Controllers\Home.php(297): App\Controllers\BaseController->frontendLoad('termsOfUse')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->termsofuse()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-20 05:49:08 --> ErrorException: Undefined variable $meta_description
+[Method: GET, Route: termsofuse]
+in APPPATH\Views\home\common\header.php on line 6.
+ 1 APPPATH\Views\home\common\header.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $meta_description', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+ 5 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [])
+ 6 APPPATH\Controllers\Home.php(297): App\Controllers\BaseController->frontendLoad('termsOfUse')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->termsofuse()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-20 05:49:08 --> ErrorException: Undefined variable $meta_description
+[Method: GET, Route: termsofuse]
+in APPPATH\Views\home\common\header.php on line 6.
+ 1 APPPATH\Views\home\common\header.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $meta_description', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+ 5 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [])
+ 6 APPPATH\Controllers\Home.php(297): App\Controllers\BaseController->frontendLoad('termsOfUse')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->termsofuse()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-20 06:42:20 --> ErrorException: Undefined variable $service
+[Method: GET, Route: /]
+in APPPATH\Views\home\common\footer.php on line 104.
+ 1 APPPATH\Views\home\common\footer.php(104): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $service', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\footer.php', 104)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\footer.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/footer', [], true)
+ 5 APPPATH\Controllers\BaseController.php(74): view('home/common/footer', [...])
+ 6 APPPATH\Controllers\Home.php(54): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

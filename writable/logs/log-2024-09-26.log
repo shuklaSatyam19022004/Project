@@ -1,0 +1,270 @@
+CRITICAL - 2024-09-26 05:40:47 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:40:47 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:40:48 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:40:48 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:40:57 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:40:58 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:41:05 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:41:05 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:41:05 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 05:41:05 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 07:43:19 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 07:43:19 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 07:43:19 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 07:43:19 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 10:54:46 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 10:54:46 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 10:54:46 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 10:54:46 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 13:34:40 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: contact.html]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('contact.html')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 13:34:42 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 13:34:42 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 13:34:42 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 13:34:42 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 14:07:54 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 14:07:54 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff2]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff2')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 14:07:55 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Medium.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Medium.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-09-26 14:07:55 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: assets/css/assets/fonts/Lato-Semibold.woff]
+in APPPATH/Controllers/Home.php on line 54.
+ 1 APPPATH/Controllers/Home.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', '/home2/cwltechin/public_html/ykg_corp/app/Controllers/Home.php', 54)
+ 2 SYSTEMPATH/CodeIgniter.php(933): App\Controllers\Home->serviceDetail('assets', 'css', 'assets', 'fonts', 'Lato-Semibold.woff')
+ 3 SYSTEMPATH/CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH/CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH/Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH/Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH/index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

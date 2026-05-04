@@ -1,0 +1,1697 @@
+CRITICAL - 2024-11-15 04:58:15 --> ErrorException: Undefined array key "text4"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 260.
+ 1 APPPATH\Views\home\index.php(260): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text4"', 'F:\\xampp\\htdocs\\trip-wizard\\app\\Views\\home\\index.php', 260)
+ 2 SYSTEMPATH\View\View.php(234): include('F:\\xampp\\htdocs\\trip-wizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(40): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 04:58:51 --> ErrorException: Undefined variable $why
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 258.
+ 1 APPPATH\Views\home\index.php(258): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $why', 'F:\\xampp\\htdocs\\trip-wizard\\app\\Views\\home\\index.php', 258)
+ 2 SYSTEMPATH\View\View.php(234): include('F:\\xampp\\htdocs\\trip-wizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(40): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 05:12:26 --> ParseError: Unclosed '{' on line 188
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 712.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 4 APPPATH\Controllers\Home.php(40): App\Controllers\BaseController->frontendLoad('index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 06:46:16 --> ErrorException: Undefined array key ""
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 201.
+ 1 APPPATH\Views\home\index.php(201): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key ""', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\index.php', 201)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(40): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 07:34:38 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/nemt-soft-feature]
+in APPPATH\Views\admin\nemtsoftFeature\index.php on line 30.
+ 1 APPPATH\Views\admin\nemtsoftFeature\index.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\nemtsoftFeature\\index.php', 30)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\nemtsoftFeature\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/nemtsoftFeature/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/nemtsoftFeature/index', [])
+ 6 APPPATH\Controllers\Admin\NemtsoftFeature.php(16): App\Controllers\BaseController->adminFrontendLoad('nemtsoftFeature/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\NemtsoftFeature->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtsoftFeature))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 07:39:02 --> ParseError: syntax error, unexpected token "return"
+[Method: GET, Route: admin/nemt-soft/create]
+in APPPATH\Controllers\Admin\NemtsoftFeature.php on line 20.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(296): CodeIgniter\Autoloader\Autoloader->includeFile('E:\\Xampp\\htdocs\\trip-wizard\\app\\Controllers\\Admin\\NemtsoftFeature.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(272): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Controllers\\Admin\\NemtsoftFeature')
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass('App\\Controllers\\Admin\\NemtsoftFeature')
+ 4 SYSTEMPATH\CodeIgniter.php(887): class_exists('\\App\\Controllers\\Admin\\NemtsoftFeature', true)
+ 5 SYSTEMPATH\CodeIgniter.php(496): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 08:59:14 --> ErrorException: Undefined array key "thumimage"
+[Method: GET, Route: admin/nemt-soft/edit/3]
+in APPPATH\Views\admin\nemtsoftFeature\edit.php on line 33.
+ 1 APPPATH\Views\admin\nemtsoftFeature\edit.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "thumimage"', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\nemtsoftFeature\\edit.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\nemtsoftFeature\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/nemtsoftFeature/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/nemtsoftFeature/edit', [...])
+ 6 APPPATH\Controllers\Admin\NemtsoftFeature.php(73): App\Controllers\BaseController->adminFrontendLoad('nemtsoftFeature/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\NemtsoftFeature->edit('3')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtsoftFeature))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 09:56:41 --> mysqli_sql_exception: Unknown column 'cat_id' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 09:56:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cat_id' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/6]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 09:56:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cat_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 09:56:41 --> [Caused by] mysqli_sql_exception: Unknown column 'cat_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:00:53 --> mysqli_sql_exception: Unknown column 'cat_id' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:00:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cat_id' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/6]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:00:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cat_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:00:53 --> [Caused by] mysqli_sql_exception: Unknown column 'cat_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:02:05 --> mysqli_sql_exception: Unknown column 'cat_id' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:02:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cat_id' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/6]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:02:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cat_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:02:05 --> [Caused by] mysqli_sql_exception: Unknown column 'cat_id' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = \'6\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cat_id` = :cat_id:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(24): App\Models\Admin\WhychooseusModel->whyedit('6')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('6')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:02:07 --> ErrorException: Undefined variable $solution
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 34.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $solution', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(16): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:02:09 --> ErrorException: Undefined variable $solution
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 34.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $solution', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(16): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:02:32 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 34.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(16): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:02:48 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 34.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(16): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:06:09 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 34.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(16): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:08:44 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 34.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(17): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:09:12 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 34.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(17): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:14:59 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 54.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 54)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(17): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:20:06 --> ErrorException: Undefined array key "category"
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Views\admin\Why_choose_us\index.php on line 36.
+ 1 APPPATH\Views\admin\Why_choose_us\index.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "category"', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php', 36)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/index', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(16): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:20:58 --> mysqli_sql_exception: Unknown column 'cid' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:20:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:20:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:20:58 --> [Caused by] mysqli_sql_exception: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:23:10 --> mysqli_sql_exception: Unknown column 'cid' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:23:10 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:10 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:10 --> [Caused by] mysqli_sql_exception: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:23:11 --> mysqli_sql_exception: Unknown column 'cid' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:23:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:11 --> [Caused by] mysqli_sql_exception: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:23:11 --> mysqli_sql_exception: Unknown column 'cid' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:23:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:11 --> [Caused by] mysqli_sql_exception: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:23:12 --> mysqli_sql_exception: Unknown column 'cid' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:23:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:12 --> [Caused by] mysqli_sql_exception: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:23:12 --> mysqli_sql_exception: Unknown column 'cid' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:23:12 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:12 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:12 --> [Caused by] mysqli_sql_exception: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:23:58 --> mysqli_sql_exception: Unknown column 'cid' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:23:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:58 --> [Caused by] mysqli_sql_exception: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-15 10:23:58 --> mysqli_sql_exception: Unknown column 'cid' in 'where clause' in E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\trip-wizard\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\trip-wizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\trip-wizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\trip-wizard\app\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\trip-wizard\app\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+#6 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+#7 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+#8 E:\Xampp\htdocs\trip-wizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\trip-wizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\trip-wizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\trip-wizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-15 10:23:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 2 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 4 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:23:58 --> [Caused by] mysqli_sql_exception: Unknown column 'cid' in 'where clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = \'8\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `why_choose_us`
+WHERE `cid` = :cid:', [...], false)
+ 5 APPPATH\Models\Admin\WhychooseusModel.php(26): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(20): App\Models\Admin\WhychooseusModel->whyedit('8')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:24:14 --> ErrorException: Undefined variable $datap
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in APPPATH\Controllers\Admin\Whychooseus.php on line 21.
+ 1 APPPATH\Controllers\Admin\Whychooseus.php(21): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $datap', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Controllers\\Admin\\Whychooseus.php', 21)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:25:27 --> ErrorException: Undefined variable $id
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in APPPATH\Views\admin\Why_choose_us\edit-whychooseus.php on line 18.
+ 1 APPPATH\Views\admin\Why_choose_us\edit-whychooseus.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\edit-whychooseus.php', 18)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\edit-whychooseus.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/edit-whychooseus', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/edit-whychooseus', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(22): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/edit-whychooseus', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:26:05 --> ErrorException: Undefined array key "image1"
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/8]
+in APPPATH\Views\admin\Why_choose_us\edit-whychooseus.php on line 24.
+ 1 APPPATH\Views\admin\Why_choose_us\edit-whychooseus.php(24): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image1"', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\edit-whychooseus.php', 24)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\admin\\Why_choose_us\\edit-whychooseus.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Why_choose_us/edit-whychooseus', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Why_choose_us/edit-whychooseus', [...])
+ 6 APPPATH\Controllers\Admin\Whychooseus.php(22): App\Controllers\BaseController->adminFrontendLoad('Why_choose_us/edit-whychooseus', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('8')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:43:16 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::getRowArray()
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 26.
+ 1 APPPATH\Controllers\Admin\Whychooseus.php(21): App\Models\Admin\WhychooseusModel->whyedit('12')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->edit('12')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:47:58 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:48:01 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:48:07 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/10]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:48:09 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/9]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:48:33 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:48:54 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:48:56 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:49:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:49:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:49:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:49:41 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:45 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:46 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($data, $id) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:56 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:57 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:58 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:58 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:58 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:58 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:58 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:50:58 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:51:24 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:04 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:10 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 19.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:25 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:26 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:26 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:27 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:55 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:55 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:56 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:56 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:52:56 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:02 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:02 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:02 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:02 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:02 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:25 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:25 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:26 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:26 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:26 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:26 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:26 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:41 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:42 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:42 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:42 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:54:42 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:55:04 --> CodeIgniter\Database\Exceptions\DataException: Allowed fields must be specified for model: "App\Models\Admin\WhychooseusModel"
+[Method: POST, Route: admin/whychooseus/update]
+in SYSTEMPATH\BaseModel.php on line 1339.
+ 1 SYSTEMPATH\BaseModel.php(1339): CodeIgniter\Database\Exceptions\DataException::forInvalidAllowedFields('App\\Models\\Admin\\WhychooseusModel')
+ 2 SYSTEMPATH\BaseModel.php(1006): CodeIgniter\BaseModel->doProtectFields([...])
+ 3 SYSTEMPATH\Model.php(865): CodeIgniter\BaseModel->update([...], [...])
+ 4 APPPATH\Controllers\Admin\Whychooseus.php(36): CodeIgniter\Model->update('12', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Whychooseus->update()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Whychooseus))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 10:55:12 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:01 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:02 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:02 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:02 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:03 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:03 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:03 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:03 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:03 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:46 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:56:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:06 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:46 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:46 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:46 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:47 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:49 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:49 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:49 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:57:50 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:38 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:38 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:38 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:39 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:39 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:39 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:40 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:41 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:41 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:41 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:41 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:42 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:58:42 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/whychooseus/edit-whychooseus/12]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 10:59:13 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:00:00 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:00:00 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:00:00 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:00:01 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:00:01 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:00:01 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:00:01 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:00:01 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:46 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:48 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:49 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:49 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:49 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:02:49 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:03:42 --> ErrorException: Declaration of App\Models\Admin\WhychooseusModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 27.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:04:38 --> ErrorException: Cannot redeclare App\Models\Admin\WhychooseusModel::updatedata()
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 39.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:04:40 --> ErrorException: Cannot redeclare App\Models\Admin\WhychooseusModel::updatedata()
+[Method: GET, Route: admin/why-choose-us]
+in APPPATH\Models\Admin\WhychooseusModel.php on line 39.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-15 11:34:01 --> ErrorException: Undefined variable $whychooseus
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 229.
+ 1 APPPATH\Views\home\index.php(229): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $whychooseus', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\index.php', 229)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(40): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 11:56:20 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: feature/jih]
+in APPPATH\Views\home\feature.php on line 3.
+ 1 APPPATH\Views\home\feature.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php', 3)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/feature', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/feature', [...])
+ 6 APPPATH\Controllers\Home.php(100): App\Controllers\BaseController->frontendLoad('feature', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->feature('jih')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 12:47:00 --> ErrorException: Undefined variable $data
+[Method: GET, Route: feature/connected-transportation-network]
+in APPPATH\Controllers\Home.php on line 100.
+ 1 APPPATH\Controllers\Home.php(100): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Controllers\\Home.php', 100)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->feature('connected-transportation-network')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 12:47:10 --> ErrorException: Undefined variable $feature
+[Method: GET, Route: feature/connected-transportation-network]
+in APPPATH\Views\home\feature.php on line 3.
+ 1 APPPATH\Views\home\feature.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $feature', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php', 3)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/feature', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/feature', [])
+ 6 APPPATH\Controllers\Home.php(100): App\Controllers\BaseController->frontendLoad('feature')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->feature('connected-transportation-network')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 12:47:14 --> ErrorException: Undefined variable $feature
+[Method: GET, Route: feature/real-time-ride-tracking]
+in APPPATH\Views\home\feature.php on line 3.
+ 1 APPPATH\Views\home\feature.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $feature', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php', 3)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/feature', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/feature', [])
+ 6 APPPATH\Controllers\Home.php(100): App\Controllers\BaseController->frontendLoad('feature')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->feature('real-time-ride-tracking')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 12:47:15 --> ErrorException: Undefined variable $feature
+[Method: GET, Route: feature/customizable-user-experience]
+in APPPATH\Views\home\feature.php on line 3.
+ 1 APPPATH\Views\home\feature.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $feature', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php', 3)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/feature', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/feature', [])
+ 6 APPPATH\Controllers\Home.php(100): App\Controllers\BaseController->frontendLoad('feature')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->feature('customizable-user-experience')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 12:47:21 --> ErrorException: Undefined variable $feature
+[Method: GET, Route: feature/customizable-user-experience]
+in APPPATH\Views\home\feature.php on line 3.
+ 1 APPPATH\Views\home\feature.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $feature', 'E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php', 3)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\trip-wizard\\app\\Views\\home\\feature.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/feature', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/feature', [])
+ 6 APPPATH\Controllers\Home.php(100): App\Controllers\BaseController->frontendLoad('feature')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->feature('customizable-user-experience')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-15 13:04:20 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "home/.php"
+[Method: GET, Route: feature/connected-transportation-network]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('home/.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/', [])
+ 4 APPPATH\Controllers\Home.php(100): App\Controllers\BaseController->frontendLoad('')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->feature('connected-transportation-network')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

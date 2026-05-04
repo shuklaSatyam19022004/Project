@@ -1,0 +1,346 @@
+CRITICAL - 2024-12-18 12:42:54 --> ErrorException: Undefined variable $service
+[Method: GET, Route: /]
+in APPPATH\Views\home\common\footer.php on line 78.
+ 1 APPPATH\Views\home\common\footer.php(78): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $service', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\footer.php', 78)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\footer.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/footer', [], true)
+ 5 APPPATH\Controllers\BaseController.php(74): view('home/common/footer', [...])
+ 6 APPPATH\Controllers\Home.php(54): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 12:43:20 --> ErrorException: Undefined variable $service
+[Method: GET, Route: blogsDetail/financial-decisions]
+in APPPATH\Views\home\common\footer.php on line 78.
+ 1 APPPATH\Views\home\common\footer.php(78): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $service', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\footer.php', 78)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\footer.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/footer', [], true)
+ 5 APPPATH\Controllers\BaseController.php(74): view('home/common/footer', [...])
+ 6 APPPATH\Controllers\Home.php(209): App\Controllers\BaseController->frontendLoad('blogsDetail', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogsDetail('financial-decisions')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 12:43:25 --> ErrorException: Undefined variable $service
+[Method: GET, Route: /]
+in APPPATH\Views\home\common\footer.php on line 78.
+ 1 APPPATH\Views\home\common\footer.php(78): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $service', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\footer.php', 78)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\footer.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/footer', [], true)
+ 5 APPPATH\Controllers\BaseController.php(74): view('home/common/footer', [...])
+ 6 APPPATH\Controllers\Home.php(54): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 12:55:54 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: admin/service-enquiry]
+in APPPATH\Views\admin\enquiry\serviceEnquery.php on line 42.
+ 1 APPPATH\Views\admin\enquiry\serviceEnquery.php(42): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\serviceEnquery.php', 42)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\serviceEnquery.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/enquiry/serviceEnquery', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/enquiry/serviceEnquery', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(88): App\Controllers\BaseController->adminFrontendLoad('enquiry/serviceEnquery', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->serviceEnquiry()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-18 13:13:43 --> mysqli_sql_exception: Unknown column 'service_id' in 'field list' in E:\Xampp\htdocs\jjm-consultants\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\jjm-consultants\system\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `ho...', 0)
+#1 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ho...')
+#2 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ho...')
+#3 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseBuilder.php(2332): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ho...', Array, false)
+#4 E:\Xampp\htdocs\jjm-consultants\app\Models\HomeModel.php(184): CodeIgniter\Database\BaseBuilder->insert(Array)
+#5 E:\Xampp\htdocs\jjm-consultants\app\Controllers\Home.php(325): App\Models\HomeModel->homeEnquiry(Array)
+#6 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(933): App\Controllers\Home->homeEnquiry()
+#7 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\jjm-consultants\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\jjm-consultants\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\jjm-consultants\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-12-18 13:13:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'service_id' in 'field list'
+[Method: POST, Route: home-enquiry]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2332): CodeIgniter\Database\BaseConnection->query('INSERT INTO `home_enquiry` (`service_id`, `url`, `name`, `email`, `subject`, `message`, `date`) VALUES (:service_id:, :url:, :name:, :email:, :subject:, :message:, :date:)', [...], false)
+ 2 APPPATH\Models\HomeModel.php(184): CodeIgniter\Database\BaseBuilder->insert([...])
+ 3 APPPATH\Controllers\Home.php(325): App\Models\HomeModel->homeEnquiry([...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->homeEnquiry()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 13:13:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'service_id' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `home_enquiry` (`service_id`, `url`, `name`, `email`, `subject`, `message`, `date`) VALUES (NULL, NULL, \'Mohit kumar\', \'mohit1234@gmail.com\', \'dffda\', \'dfsasda\', \'2024-12-18 13:13:43\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `home_enquiry` (`service_id`, `url`, `name`, `email`, `subject`, `message`, `date`) VALUES (NULL, NULL, \'Mohit kumar\', \'mohit1234@gmail.com\', \'dffda\', \'dfsasda\', \'2024-12-18 13:13:43\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2332): CodeIgniter\Database\BaseConnection->query('INSERT INTO `home_enquiry` (`service_id`, `url`, `name`, `email`, `subject`, `message`, `date`) VALUES (:service_id:, :url:, :name:, :email:, :subject:, :message:, :date:)', [...], false)
+ 4 APPPATH\Models\HomeModel.php(184): CodeIgniter\Database\BaseBuilder->insert([...])
+ 5 APPPATH\Controllers\Home.php(325): App\Models\HomeModel->homeEnquiry([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->homeEnquiry()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 13:13:43 --> [Caused by] mysqli_sql_exception: Unknown column 'service_id' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('INSERT INTO `home_enquiry` (`service_id`, `url`, `name`, `email`, `subject`, `message`, `date`) VALUES (NULL, NULL, \'Mohit kumar\', \'mohit1234@gmail.com\', \'dffda\', \'dfsasda\', \'2024-12-18 13:13:43\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `home_enquiry` (`service_id`, `url`, `name`, `email`, `subject`, `message`, `date`) VALUES (NULL, NULL, \'Mohit kumar\', \'mohit1234@gmail.com\', \'dffda\', \'dfsasda\', \'2024-12-18 13:13:43\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `home_enquiry` (`service_id`, `url`, `name`, `email`, `subject`, `message`, `date`) VALUES (NULL, NULL, \'Mohit kumar\', \'mohit1234@gmail.com\', \'dffda\', \'dfsasda\', \'2024-12-18 13:13:43\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2332): CodeIgniter\Database\BaseConnection->query('INSERT INTO `home_enquiry` (`service_id`, `url`, `name`, `email`, `subject`, `message`, `date`) VALUES (:service_id:, :url:, :name:, :email:, :subject:, :message:, :date:)', [...], false)
+ 5 APPPATH\Models\HomeModel.php(184): CodeIgniter\Database\BaseBuilder->insert([...])
+ 6 APPPATH\Controllers\Home.php(325): App\Models\HomeModel->homeEnquiry([...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->homeEnquiry()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 13:26:16 --> ErrorException: Undefined array key "service_id"
+[Method: GET, Route: admin/service-enquiry]
+in APPPATH\Views\admin\enquiry\serviceEnquery.php on line 34.
+ 1 APPPATH\Views\admin\enquiry\serviceEnquery.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "service_id"', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\serviceEnquery.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\serviceEnquery.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/enquiry/serviceEnquery', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/enquiry/serviceEnquery', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(88): App\Controllers\BaseController->adminFrontendLoad('enquiry/serviceEnquery', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->serviceEnquiry()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 13:26:19 --> ErrorException: Undefined array key "service_id"
+[Method: GET, Route: admin/service-enquiry]
+in APPPATH\Views\admin\enquiry\serviceEnquery.php on line 34.
+ 1 APPPATH\Views\admin\enquiry\serviceEnquery.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "service_id"', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\serviceEnquery.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\serviceEnquery.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/enquiry/serviceEnquery', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/enquiry/serviceEnquery', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(88): App\Controllers\BaseController->adminFrontendLoad('enquiry/serviceEnquery', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->serviceEnquiry()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 13:26:26 --> ErrorException: Undefined array key "service_id"
+[Method: GET, Route: admin/service-enquiry]
+in APPPATH\Views\admin\enquiry\serviceEnquery.php on line 34.
+ 1 APPPATH\Views\admin\enquiry\serviceEnquery.php(34): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "service_id"', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\serviceEnquery.php', 34)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\serviceEnquery.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/enquiry/serviceEnquery', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/enquiry/serviceEnquery', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(88): App\Controllers\BaseController->adminFrontendLoad('enquiry/serviceEnquery', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->serviceEnquiry()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-18 17:14:53 --> mysqli_sql_exception: MySQL server has gone away in E:\Xampp\htdocs\jjm-consultants\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\jjm-consultants\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\jjm-consultants\app\Helpers\common_helper.php(218): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\jjm-consultants\app\Views\home\common\header.php(96): transportation()
+#6 E:\Xampp\htdocs\jjm-consultants\system\View\View.php(234): include('E:\\Xampp\\htdocs...')
+#7 E:\Xampp\htdocs\jjm-consultants\system\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+#8 E:\Xampp\htdocs\jjm-consultants\system\Common.php(1171): CodeIgniter\View\View->render('home/common/hea...', Array, true)
+#9 E:\Xampp\htdocs\jjm-consultants\app\Controllers\BaseController.php(72): view('home/common/hea...', Array)
+#10 E:\Xampp\htdocs\jjm-consultants\app\Controllers\Home.php(54): App\Controllers\BaseController->frontendLoad('index', Array)
+#11 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#12 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#13 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#14 E:\Xampp\htdocs\jjm-consultants\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#15 E:\Xampp\htdocs\jjm-consultants\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#16 E:\Xampp\htdocs\jjm-consultants\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#17 {main}
+CRITICAL - 2024-12-18 17:14:53 --> CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `service`
+WHERE `type` = :type:
+AND `status` = :status:', [...], false)
+ 2 APPPATH\Helpers\common_helper.php(218): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Views\home\common\header.php(96): transportation()
+ 4 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 5 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 6 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+ 7 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [...])
+ 8 APPPATH\Controllers\Home.php(54): App\Controllers\BaseController->frontendLoad('index', [...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+10 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+11 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 17:14:53 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `service`
+WHERE `type` = \'Transportation-Services\'
+AND `status` = 1')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `service`
+WHERE `type` = \'Transportation-Services\'
+AND `status` = 1')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `service`
+WHERE `type` = :type:
+AND `status` = :status:', [...], false)
+ 4 APPPATH\Helpers\common_helper.php(218): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Views\home\common\header.php(96): transportation()
+ 6 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 7 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 8 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+ 9 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [...])
+10 APPPATH\Controllers\Home.php(54): App\Controllers\BaseController->frontendLoad('index', [...])
+11 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+12 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+13 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+14 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+15 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+16 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 17:14:53 --> [Caused by] mysqli_sql_exception: MySQL server has gone away
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `service`
+WHERE `type` = \'Transportation-Services\'
+AND `status` = 1', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `service`
+WHERE `type` = \'Transportation-Services\'
+AND `status` = 1')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `service`
+WHERE `type` = \'Transportation-Services\'
+AND `status` = 1')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `service`
+WHERE `type` = :type:
+AND `status` = :status:', [...], false)
+ 5 APPPATH\Helpers\common_helper.php(218): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Views\home\common\header.php(96): transportation()
+ 7 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\home\\common\\header.php')
+ 8 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 9 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/common/header', [], true)
+10 APPPATH\Controllers\BaseController.php(72): view('home/common/header', [...])
+11 APPPATH\Controllers\Home.php(54): App\Controllers\BaseController->frontendLoad('index', [...])
+12 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+13 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+14 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+15 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+16 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+17 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-12-18 17:15:03 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in E:\Xampp\htdocs\jjm-consultants\system\Database\MySQLi\Connection.php:186
+Stack trace:
+#0 E:\Xampp\htdocs\jjm-consultants\system\Database\MySQLi\Connection.php(186): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'jjm-consultants', 3306, '', 0)
+#1 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\jjm-consultants\app\Models\HomeModel.php(33): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\jjm-consultants\app\Controllers\Home.php(28): App\Models\HomeModel->banner()
+#6 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\jjm-consultants\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\jjm-consultants\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\jjm-consultants\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in E:\Xampp\htdocs\jjm-consultants\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\Xampp\htdocs\jjm-consultants\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 E:\Xampp\htdocs\jjm-consultants\app\Models\HomeModel.php(33): CodeIgniter\Database\BaseBuilder->get()
+#4 E:\Xampp\htdocs\jjm-consultants\app\Controllers\Home.php(28): App\Models\HomeModel->banner()
+#5 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#6 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 E:\Xampp\htdocs\jjm-consultants\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\Xampp\htdocs\jjm-consultants\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 E:\Xampp\htdocs\jjm-consultants\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 E:\Xampp\htdocs\jjm-consultants\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2024-12-18 17:15:03 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `banner`
+WHERE `status` = :status:', [...], false)
+ 3 APPPATH\Models\HomeModel.php(33): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(28): App\Models\HomeModel->banner()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 17:40:28 --> ErrorException: Undefined variable $contactList
+[Method: GET, Route: admin/homeEnquiry]
+in APPPATH\Views\admin\enquiry\contactUs.php on line 31.
+ 1 APPPATH\Views\admin\enquiry\contactUs.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $contactList', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\contactUs.php', 31)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\contactUs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/enquiry/contactUs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/enquiry/contactUs', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(76): App\Controllers\BaseController->adminFrontendLoad('enquiry/contactUs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->homeEnquiry()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 17:58:42 --> ErrorException: Undefined variable $contactList
+[Method: GET, Route: admin/homeEnquiry]
+in APPPATH\Views\admin\enquiry\contactUs.php on line 31.
+ 1 APPPATH\Views\admin\enquiry\contactUs.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $contactList', 'E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\contactUs.php', 31)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\jjm-consultants\\app\\Views\\admin\\enquiry\\contactUs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/enquiry/contactUs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/enquiry/contactUs', [...])
+ 6 APPPATH\Controllers\Admin\Home.php(76): App\Controllers\BaseController->adminFrontendLoad('enquiry/contactUs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->homeEnquiry()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-12-18 18:05:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/service/edit.php"
+[Method: GET, Route: admin/service/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/service/edit.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/service/edit', [], true)
+ 3 APPPATH\Controllers\BaseController.php(65): view('admin/service/edit', [...])
+ 4 APPPATH\Controllers\Admin\ServiceController.php(84): App\Controllers\BaseController->adminFrontendLoad('service/edit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\ServiceController->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\ServiceController))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

@@ -1,0 +1,1408 @@
+ERROR - 2024-11-11 05:19:18 --> mysqli_sql_exception: Unknown column 'rating' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `nemtpro...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `nemtpro...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `nemtpro...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `nemtpro...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\NemtProvidersModel.php(25): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\NemtProviders.php(75): App\Models\Admin\NemtProvidersModel->updateabout('1', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\NemtProviders->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtProviders))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 05:19:18 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'rating' in 'field list'
+[Method: POST, Route: admin/nemtproviders/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `nemtproviders` SET `heading` = :heading:, `description` = :description:, `heading1` = :heading1:, `rating` = :rating:, `time` = :time:, `description1` = :description1:, `heading2` = :heading2:, `description2` = :description2:, `heading3` = :heading3:, `description3` = :description3:, `heading4` = :heading4:, `description4` = :description4:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\NemtProvidersModel.php(25): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\NemtProviders.php(75): App\Models\Admin\NemtProvidersModel->updateabout('1', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\NemtProviders->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtProviders))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 05:19:18 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'rating' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `nemtproviders` SET `heading` = :heading:, `description` = :description:, `heading1` = :heading1:, `rating` = :rating:, `time` = :time:, `description1` = :description1:, `heading2` = :heading2:, `description2` = :description2:, `heading3` = :heading3:, `description3` = :description3:, `heading4` = :heading4:, `description4` = :description4:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\NemtProvidersModel.php(25): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\NemtProviders.php(75): App\Models\Admin\NemtProvidersModel->updateabout('1', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\NemtProviders->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtProviders))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 05:19:18 --> [Caused by] mysqli_sql_exception: Unknown column 'rating' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `nemtproviders` SET `heading` = :heading:, `description` = :description:, `heading1` = :heading1:, `rating` = :rating:, `time` = :time:, `description1` = :description1:, `heading2` = :heading2:, `description2` = :description2:, `heading3` = :heading3:, `description3` = :description3:, `heading4` = :heading4:, `description4` = :description4:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\NemtProvidersModel.php(25): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\NemtProviders.php(75): App\Models\Admin\NemtProvidersModel->updateabout('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\NemtProviders->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtProviders))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-11 05:19:20 --> mysqli_sql_exception: Unknown column 'rating' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `nemtpro...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `nemtpro...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `nemtpro...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `nemtpro...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\NemtProvidersModel.php(25): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\NemtProviders.php(75): App\Models\Admin\NemtProvidersModel->updateabout('1', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\NemtProviders->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtProviders))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 05:19:20 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'rating' in 'field list'
+[Method: POST, Route: admin/nemtproviders/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `nemtproviders` SET `heading` = :heading:, `description` = :description:, `heading1` = :heading1:, `rating` = :rating:, `time` = :time:, `description1` = :description1:, `heading2` = :heading2:, `description2` = :description2:, `heading3` = :heading3:, `description3` = :description3:, `heading4` = :heading4:, `description4` = :description4:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\NemtProvidersModel.php(25): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\NemtProviders.php(75): App\Models\Admin\NemtProvidersModel->updateabout('1', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\NemtProviders->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtProviders))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 05:19:20 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'rating' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `nemtproviders` SET `heading` = :heading:, `description` = :description:, `heading1` = :heading1:, `rating` = :rating:, `time` = :time:, `description1` = :description1:, `heading2` = :heading2:, `description2` = :description2:, `heading3` = :heading3:, `description3` = :description3:, `heading4` = :heading4:, `description4` = :description4:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\NemtProvidersModel.php(25): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\NemtProviders.php(75): App\Models\Admin\NemtProvidersModel->updateabout('1', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\NemtProviders->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtProviders))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 05:19:20 --> [Caused by] mysqli_sql_exception: Unknown column 'rating' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `nemtproviders` SET `heading` = \'Rajiv 100\', `description` = \'<p>adfs</p>\\r\\n\', `heading1` = \'fdas\', `rating` = NULL, `time` = NULL, `description1` = \'<p>fdas</p>\\r\\n\', `heading2` = \'fdas\', `description2` = \'<p>fdas</p>\\r\\n\', `heading3` = \'fdas\', `description3` = \'<p>fdas</p>\\r\\n\', `heading4` = \'fdas\', `description4` = \'<p>fdas</p>\\r\\n\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `nemtproviders` SET `heading` = :heading:, `description` = :description:, `heading1` = :heading1:, `rating` = :rating:, `time` = :time:, `description1` = :description1:, `heading2` = :heading2:, `description2` = :description2:, `heading3` = :heading3:, `description3` = :description3:, `heading4` = :heading4:, `description4` = :description4:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\NemtProvidersModel.php(25): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\NemtProviders.php(75): App\Models\Admin\NemtProvidersModel->updateabout('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\NemtProviders->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\NemtProviders))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 05:46:23 --> ErrorException: Array to string conversion
+[Method: GET, Route: healthplan]
+in APPPATH\Views\home\healthplan.php on line 20.
+ 1 APPPATH\Views\home\healthplan.php(20): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\healthplan.php', 20)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\healthplan.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/healthplan', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/healthplan', [...])
+ 6 APPPATH\Controllers\Home.php(82): App\Controllers\BaseController->frontendLoad('healthplan', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->healthPlans()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:10:20 --> ParseError: syntax error, unexpected token "echo"
+[Method: GET, Route: healthplan]
+in APPPATH\Views\home\healthplan.php on line 49.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/healthplan', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/healthplan', [...])
+ 4 APPPATH\Controllers\Home.php(82): App\Controllers\BaseController->frontendLoad('healthplan', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->healthPlans()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:11:32 --> ParseError: syntax error, unexpected token "echo"
+[Method: GET, Route: healthplan]
+in APPPATH\Views\home\healthplan.php on line 47.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/healthplan', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/healthplan', [...])
+ 4 APPPATH\Controllers\Home.php(82): App\Controllers\BaseController->frontendLoad('healthplan', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->healthPlans()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:32:10 --> ErrorException: Undefined array key "image3"
+[Method: GET, Route: healthplan]
+in APPPATH\Views\home\healthplan.php on line 92.
+ 1 APPPATH\Views\home\healthplan.php(92): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image3"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\healthplan.php', 92)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\healthplan.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/healthplan', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/healthplan', [...])
+ 6 APPPATH\Controllers\Home.php(82): App\Controllers\BaseController->frontendLoad('healthplan', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->healthPlans()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:37:54 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: partners]
+in SYSTEMPATH\Database\BaseConnection.php on line 927.
+ 1 SYSTEMPATH\Model.php(716): CodeIgniter\Database\BaseConnection->table(null)
+ 2 SYSTEMPATH\Model.php(922): CodeIgniter\Model->builder()
+ 3 APPPATH\Controllers\Home.php(92): CodeIgniter\Model->__call('partners', [])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->partners()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:40:22 --> ErrorException: Array to string conversion
+[Method: GET, Route: partners]
+in APPPATH\Views\home\partners.php on line 22.
+ 1 APPPATH\Views\home\partners.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\partners.php', 22)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\partners.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/partners', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/partners', [...])
+ 6 APPPATH\Controllers\Home.php(94): App\Controllers\BaseController->frontendLoad('partners', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->partners()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:40:36 --> ErrorException: Undefined array key "id"
+[Method: GET, Route: partners]
+in APPPATH\Views\home\partners.php on line 22.
+ 1 APPPATH\Views\home\partners.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "id"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\partners.php', 22)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\partners.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/partners', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/partners', [...])
+ 6 APPPATH\Controllers\Home.php(94): App\Controllers\BaseController->frontendLoad('partners', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->partners()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:41:08 --> ParseError: syntax error, unexpected token "}"
+[Method: GET, Route: partners]
+in APPPATH\Views\home\partners.php on line 24.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/partners', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/partners', [...])
+ 4 APPPATH\Controllers\Home.php(94): App\Controllers\BaseController->frontendLoad('partners', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->partners()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:41:58 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: partners]
+in APPPATH\Views\home\partners.php on line 23.
+ 1 APPPATH\Views\home\partners.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\partners.php', 23)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\partners.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/partners', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/partners', [...])
+ 6 APPPATH\Controllers\Home.php(94): App\Controllers\BaseController->frontendLoad('partners', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->partners()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 06:42:29 --> ErrorException: Undefined array key "image"
+[Method: GET, Route: partners]
+in APPPATH\Views\home\partners.php on line 23.
+ 1 APPPATH\Views\home\partners.php(23): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "image"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\partners.php', 23)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\partners.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/partners', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/partners', [...])
+ 6 APPPATH\Controllers\Home.php(94): App\Controllers\BaseController->frontendLoad('partners', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->partners()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:23:33 --> ErrorException: Cannot redeclare App\Controllers\Home::partners()
+[Method: GET, Route: nemt-service]
+in APPPATH\Controllers\Home.php on line 128.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-11 09:37:19 --> Error: Class "App\Controllers\Admin\FeatureDetailsModel" not found
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Controllers\Admin\FeatureDetails.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\FeatureDetails->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:37:21 --> Error: Class "App\Controllers\Admin\FeatureDetailsModel" not found
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Controllers\Admin\FeatureDetails.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\FeatureDetails->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:25 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:32 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:35 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:35 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:35 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:35 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:35 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:36 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:36 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:37 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:37 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:43:37 --> ErrorException: Undefined variable $category
+[Method: GET, Route: admin/feature-details]
+in APPPATH\Views\admin\Feature-details\index.php on line 38.
+ 1 APPPATH\Views\admin\Feature-details\index.php(38): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $category', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php', 38)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/index', [...])
+ 6 APPPATH\Controllers\Admin\FeatureDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('Feature-details/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\FeatureDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\FeatureDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 09:59:00 --> ErrorException: Cannot redeclare App\Controllers\Home::blogs()
+[Method: GET, Route: blog-details.html]
+in APPPATH\Controllers\Home.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-11-11 09:59:07 --> ErrorException: Cannot redeclare App\Controllers\Home::blogs()
+[Method: GET, Route: blogs]
+in APPPATH\Controllers\Home.php on line 140.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+ERROR - 2024-11-11 10:33:41 --> mysqli_sql_exception: Unknown column 'short_description' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` S...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` S...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` S...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` S...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 10:33:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+[Method: POST, Route: admin/blog/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:33:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:41\'
+WHERE `id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:41\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:33:41 --> [Caused by] mysqli_sql_exception: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:41\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:41\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:41\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-11 10:33:43 --> mysqli_sql_exception: Unknown column 'short_description' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` S...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` S...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` S...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` S...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 10:33:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+[Method: POST, Route: admin/blog/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:33:43 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:43\'
+WHERE `id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:43\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:33:43 --> [Caused by] mysqli_sql_exception: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:43\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:43\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:43\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-11 10:33:58 --> mysqli_sql_exception: Unknown column 'short_description' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` S...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` S...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` S...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` S...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 10:33:58 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+[Method: POST, Route: admin/blog/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:33:58 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:58\'
+WHERE `id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:58\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:33:58 --> [Caused by] mysqli_sql_exception: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:58\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:58\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:33:58\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-11 10:34:04 --> mysqli_sql_exception: Unknown column 'short_description' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` S...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` S...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` S...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` S...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 10:34:04 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+[Method: POST, Route: admin/blog/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:34:04 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:04\'
+WHERE `id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:04\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:34:04 --> [Caused by] mysqli_sql_exception: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:04\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:04\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:04\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-11 10:34:05 --> mysqli_sql_exception: Unknown column 'short_description' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` S...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` S...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` S...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` S...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 10:34:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+[Method: POST, Route: admin/blog/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:34:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:05\'
+WHERE `id` = \'1\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:05\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:34:05 --> [Caused by] mysqli_sql_exception: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:05\'
+WHERE `id` = \'1\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:05\'
+WHERE `id` = \'1\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dafads</p>\\r\\n\', `blog_date` = \'2024-11-11\', `short_description` = NULL, `date` = \'2024-11-11 10:34:05\'
+WHERE `id` = \'1\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('1', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-11 10:34:54 --> mysqli_sql_exception: Unknown column 'short_description' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` S...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` S...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` S...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` S...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('37', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 10:34:54 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+[Method: POST, Route: admin/blog/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('37', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:34:54 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:54\'
+WHERE `id` = \'37\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:54\'
+WHERE `id` = \'37\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('37', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:34:54 --> [Caused by] mysqli_sql_exception: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:54\'
+WHERE `id` = \'37\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:54\'
+WHERE `id` = \'37\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:54\'
+WHERE `id` = \'37\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('37', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-11-11 10:34:55 --> mysqli_sql_exception: Unknown column 'short_description' in 'field list' in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` S...', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` S...')
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` S...')
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` S...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update(Array)
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('37', Array)
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2024-11-11 10:34:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+[Method: POST, Route: admin/blog/update]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 2 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 3 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('37', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:34:55 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:55\'
+WHERE `id` = \'37\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:55\'
+WHERE `id` = \'37\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 4 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 5 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('37', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 10:34:55 --> [Caused by] mysqli_sql_exception: Unknown column 'short_description' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:55\'
+WHERE `id` = \'37\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:55\'
+WHERE `id` = \'37\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('UPDATE `blog` SET `heading` = \'Lorem Ipsum is simply dummy text of the printing industry.\', `text1` = \'Health\', `text2` = \'By Alex Manie\', `description` = \'<p>dfsdfsa</p>\\r\\n\', `blog_date` = \'2024-11-15\', `short_description` = NULL, `date` = \'2024-11-11 10:34:55\'
+WHERE `id` = \'37\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2508): CodeIgniter\Database\BaseConnection->query('UPDATE `blog` SET `heading` = :heading:, `text1` = :text1:, `text2` = :text2:, `description` = :description:, `blog_date` = :blog_date:, `short_description` = :short_description:, `date` = :date:
+WHERE `id` = :id:', [...], false)
+ 5 APPPATH\Models\Admin\BlogModel.php(52): CodeIgniter\Database\BaseBuilder->update([...])
+ 6 APPPATH\Controllers\Admin\Blog.php(75): App\Models\Admin\BlogModel->updateBlog('37', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->update()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:19:00 --> ErrorException: Undefined variable $data
+[Method: GET, Route: admin/blogs]
+in APPPATH\Controllers\Admin\BlogsController.php on line 16.
+ 1 APPPATH\Controllers\Admin\BlogsController.php(16): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\BlogsController.php', 16)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\BlogsController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\BlogsController))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:20:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/blog/edit.php"
+[Method: GET, Route: admin/blog/edit-blog/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/blog/edit.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/blog/edit', [], true)
+ 3 APPPATH\Controllers\BaseController.php(65): view('admin/blog/edit', [...])
+ 4 APPPATH\Controllers\Admin\Blog.php(53): App\Controllers\BaseController->adminFrontendLoad('blog/edit', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->edit('1')
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:32:46 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:32:49 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:01 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:03 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:03 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:03 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:03 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:03 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:04 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:04 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:04 --> Error: Class "App\Models\Admin\BlogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:22 --> Error: Class "App\Models\Admin\blogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:23 --> Error: Class "App\Models\Admin\blogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:34:31 --> Error: Class "App\Models\Admin\blogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:35:02 --> Error: Class "App\Models\Admin\blogModel" not found
+[Method: GET, Route: admin/blog]
+in APPPATH\Controllers\Admin\Blog.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\Blog->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 11:58:24 --> ErrorException: Undefined array key "text3"
+[Method: GET, Route: admin/blog/edit-blog/1]
+in APPPATH\Views\admin\latest-blog\edit.php on line 71.
+ 1 APPPATH\Views\admin\latest-blog\edit.php(71): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text3"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\latest-blog\\edit.php', 71)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\latest-blog\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/latest-blog/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/latest-blog/edit', [...])
+ 6 APPPATH\Controllers\Admin\Blog.php(54): App\Controllers\BaseController->adminFrontendLoad('latest-blog/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Blog->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Blog))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:17:50 --> ErrorException: Undefined variable $blogs
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $blogs', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:03 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:05 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:05 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:05 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:05 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:25 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:29 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:30 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:30 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:18:30 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:21:08 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:21:10 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 25.
+ 1 APPPATH\Views\home\blogs.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 25)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:29:39 --> ErrorException: Undefined array key "shortdescription"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 54.
+ 1 APPPATH\Views\home\blogs.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "shortdescription"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 54)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:29:53 --> ErrorException: Undefined array key "shor_tdescription"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 54.
+ 1 APPPATH\Views\home\blogs.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "shor_tdescription"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 54)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:34:53 --> ErrorException: Undefined variable $blogdata
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 30.
+ 1 APPPATH\Views\home\blogs.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $blogdata', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php', 30)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\blogs.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 6 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:35:24 --> ParseError: syntax error, unexpected identifier "strtotime", expecting ")"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 30.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 4 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 12:35:26 --> ParseError: syntax error, unexpected identifier "strtotime", expecting ")"
+[Method: GET, Route: blogs]
+in APPPATH\Views\home\blogs.php on line 30.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/blogs', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/blogs', [...])
+ 4 APPPATH\Controllers\Home.php(131): App\Controllers\BaseController->frontendLoad('blogs', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->blogs()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 13:22:55 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/blogdetails]
+in APPPATH\Views\admin\BlogsDetails\index.php on line 29.
+ 1 APPPATH\Views\admin\BlogsDetails\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\BlogsDetails\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\BlogsDetails\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/BlogsDetails/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/BlogsDetails/index', [...])
+ 6 APPPATH\Controllers\Admin\BlogDetails.php(16): App\Controllers\BaseController->adminFrontendLoad('BlogsDetails/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\BlogDetails->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\BlogDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 13:25:08 --> ErrorException: Undefined array key "heading2"
+[Method: GET, Route: admin/blogsDetails/1]
+in APPPATH\Views\admin\Feature-details\edit.php on line 67.
+ 1 APPPATH\Views\admin\Feature-details\edit.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\edit.php', 67)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\Feature-details\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/Feature-details/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/Feature-details/edit', [...])
+ 6 APPPATH\Controllers\Admin\BlogDetails.php(23): App\Controllers\BaseController->adminFrontendLoad('Feature-details/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\BlogDetails->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\BlogDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 13:25:46 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/blogsDetails/1]
+in APPPATH\Views\admin\BlogsDetails\edit.php on line 17.
+ 1 APPPATH\Views\admin\BlogsDetails\edit.php(17): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\BlogsDetails\\edit.php', 17)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\BlogsDetails\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/BlogsDetails/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/BlogsDetails/edit', [...])
+ 6 APPPATH\Controllers\Admin\BlogDetails.php(23): App\Controllers\BaseController->adminFrontendLoad('BlogsDetails/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\BlogDetails->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\BlogDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-11-11 13:26:11 --> ErrorException: Undefined array key "heading2"
+[Method: GET, Route: admin/blogsDetails/1]
+in APPPATH\Views\admin\BlogsDetails\edit.php on line 67.
+ 1 APPPATH\Views\admin\BlogsDetails\edit.php(67): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading2"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\BlogsDetails\\edit.php', 67)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\BlogsDetails\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/BlogsDetails/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/BlogsDetails/edit', [...])
+ 6 APPPATH\Controllers\Admin\BlogDetails.php(23): App\Controllers\BaseController->adminFrontendLoad('BlogsDetails/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\BlogDetails->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\BlogDetails))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

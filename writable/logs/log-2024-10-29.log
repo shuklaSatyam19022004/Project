@@ -1,0 +1,757 @@
+CRITICAL - 2024-10-29 04:44:40 --> ParseError: syntax error, unexpected token "/"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 245.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 4 APPPATH\Controllers\Home.php(32): App\Controllers\BaseController->frontendLoad('index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-10-29 04:51:24 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:186
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(186): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'ykg', 3306, '', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\HomeModel.php(24): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 E:\Xampp\htdocs\TripWizard\app\Models\HomeModel.php(24): CodeIgniter\Database\BaseBuilder->get()
+#4 E:\Xampp\htdocs\TripWizard\app\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+#5 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2024-10-29 04:51:24 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `testimonial`', [], false)
+ 3 APPPATH\Models\HomeModel.php(24): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2024-10-29 04:51:43 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:186
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php(186): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'ykg', 3306, '', 0)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#3 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 E:\Xampp\htdocs\TripWizard\app\Models\HomeModel.php(24): CodeIgniter\Database\BaseBuilder->get()
+#5 E:\Xampp\htdocs\TripWizard\app\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in E:\Xampp\htdocs\TripWizard\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 E:\Xampp\htdocs\TripWizard\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#2 E:\Xampp\htdocs\TripWizard\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 E:\Xampp\htdocs\TripWizard\app\Models\HomeModel.php(24): CodeIgniter\Database\BaseBuilder->get()
+#4 E:\Xampp\htdocs\TripWizard\app\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+#5 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#6 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 E:\Xampp\htdocs\TripWizard\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 E:\Xampp\htdocs\TripWizard\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 E:\Xampp\htdocs\TripWizard\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 E:\Xampp\htdocs\TripWizard\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2024-10-29 04:51:43 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `testimonial`', [], false)
+ 3 APPPATH\Models\HomeModel.php(24): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(26): App\Models\HomeModel->testimonial()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 04:58:13 --> ErrorException: Undefined array key "text1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 262.
+ 1 APPPATH\Views\home\index.php(262): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 262)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(33): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 05:16:47 --> ErrorException: Undefined array key "cat_id"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 255.
+ 1 APPPATH\Views\home\index.php(255): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "cat_id"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 255)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(34): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 05:20:55 --> ErrorException: Undefined variable $why
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 244.
+ 1 APPPATH\Views\home\index.php(244): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $why', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 244)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(34): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 05:21:01 --> ErrorException: Undefined variable $d
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 244.
+ 1 APPPATH\Views\home\index.php(244): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $d', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 244)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(34): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:22:31 --> ParseError: syntax error, unexpected single-quoted string "", expecting ")"
+[Method: GET, Route: admin/home-page]
+in APPPATH\Views\admin\common\header.php on line 125.
+ 1 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/common/header', [], true)
+ 3 APPPATH\Controllers\BaseController.php(64): view('admin/common/header', [...])
+ 4 APPPATH\Controllers\Admin\Home.php(16): App\Controllers\BaseController->adminFrontendLoad('Home/index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:27:46 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 29.
+ 1 APPPATH\Views\admin\why_us\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:40:25 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 29.
+ 1 APPPATH\Views\admin\why_us\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:48:06 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 29.
+ 1 APPPATH\Views\admin\why_us\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:49:55 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 33.
+ 1 APPPATH\Views\admin\why_us\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:50:18 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 33.
+ 1 APPPATH\Views\admin\why_us\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:50:20 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 33.
+ 1 APPPATH\Views\admin\why_us\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:50:21 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 33.
+ 1 APPPATH\Views\admin\why_us\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:50:21 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 33.
+ 1 APPPATH\Views\admin\why_us\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:50:21 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 33.
+ 1 APPPATH\Views\admin\why_us\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:50:27 --> ErrorException: Undefined variable $home
+[Method: GET, Route: admin/whyus]
+in APPPATH\Views\admin\why_us\index.php on line 33.
+ 1 APPPATH\Views\admin\why_us\index.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $home', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php', 33)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/index', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(16): App\Controllers\BaseController->adminFrontendLoad('why_us/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 06:52:24 --> ErrorException: Undefined array key "text1"
+[Method: GET, Route: admin/whyus/edit/1]
+in APPPATH\Views\admin\why_us\edit.php on line 54.
+ 1 APPPATH\Views\admin\why_us\edit.php(54): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\edit.php', 54)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/edit', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(20): App\Controllers\BaseController->adminFrontendLoad('why_us/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:42:09 --> ErrorException: Array to string conversion
+[Method: GET, Route: /]
+in APPPATH\Controllers\Home.php on line 33.
+ 1 APPPATH\Controllers\Home.php(33): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Array to string conversion', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Home.php', 33)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:43:32 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:44:04 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:45:04 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:46:02 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:46:38 --> ErrorException: Undefined array key "text1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:46:38 --> ErrorException: Undefined array key "text1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:46:39 --> ErrorException: Undefined array key "text1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:46:39 --> ErrorException: Undefined array key "text1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:46:39 --> ErrorException: Undefined array key "text1"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text1"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:47:09 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:47:10 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:47:10 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:47:10 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:47:10 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:48:33 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:48:33 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:48:33 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:48:34 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 07:48:56 --> ErrorException: Undefined array key "heading"
+[Method: GET, Route: /]
+in APPPATH\Views\home\index.php on line 519.
+ 1 APPPATH\Views\home\index.php(519): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "heading"', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php', 519)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\home\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/index', [...])
+ 6 APPPATH\Controllers\Home.php(35): App\Controllers\BaseController->frontendLoad('index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 09:19:45 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: admin/whyus/edit/1]
+in APPPATH\Views\admin\why_us\edit.php on line 18.
+ 1 APPPATH\Views\admin\why_us\edit.php(18): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\edit.php', 18)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\why_us\\edit.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/why_us/edit', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/why_us/edit', [...])
+ 6 APPPATH\Controllers\Admin\WhyusController.php(20): App\Controllers\BaseController->adminFrontendLoad('why_us/edit', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\WhyusController->edit('1')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\WhyusController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 09:20:32 --> Error: Class "App\Models\Admin\solutionModel" not found
+[Method: GET, Route: admin/solution]
+in APPPATH\Controllers\Admin\SolutionsController.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\SolutionsController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 09:21:18 --> Error: Class "App\Models\Admin\solutionModel" not found
+[Method: GET, Route: admin/solution]
+in APPPATH\Controllers\Admin\SolutionsController.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\SolutionsController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 09:21:47 --> Error: Class "App\Models\Admin\solutionModel" not found
+[Method: GET, Route: admin/solution]
+in APPPATH\Controllers\Admin\SolutionsController.php on line 11.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Admin\SolutionsController->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(500): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 09:23:33 --> ErrorException: Undefined variable $whyusdata
+[Method: GET, Route: admin/solution]
+in APPPATH\Views\admin\solutions\index.php on line 29.
+ 1 APPPATH\Views\admin\solutions\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $whyusdata', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\solutions\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('E:\\Xampp\\htdocs\\TripWizard\\app\\Views\\admin\\solutions\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/solutions/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/solutions/index', [])
+ 6 APPPATH\Controllers\Admin\SolutionsController.php(16): App\Controllers\BaseController->adminFrontendLoad('solutions/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\SolutionsController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\SolutionsController))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 09:23:53 --> ErrorException: Undefined property: App\Controllers\Admin\SolutionsController::$whyusMosolutionModeldel
+[Method: GET, Route: admin/solution]
+in APPPATH\Controllers\Admin\SolutionsController.php on line 15.
+ 1 APPPATH\Controllers\Admin\SolutionsController.php(15): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\SolutionsController::$whyusMosolutionModeldel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Admin\\SolutionsController.php', 15)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\SolutionsController->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\SolutionsController))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 09:42:45 --> ErrorException: Cannot redeclare App\Models\HomeModel::whyus()
+[Method: GET, Route: /]
+in APPPATH\Models\HomeModel.php on line 66.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2024-10-29 12:05:55 --> ErrorException: Undefined property: App\Controllers\Home::$appointmentModel
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 60.
+ 1 APPPATH\Controllers\Home.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$appointmentModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Home.php', 60)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 12:06:14 --> ErrorException: Undefined property: App\Controllers\Home::$appointmentModel
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 60.
+ 1 APPPATH\Controllers\Home.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$appointmentModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Home.php', 60)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 12:06:20 --> ErrorException: Undefined property: App\Controllers\Home::$appointmentModel
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 60.
+ 1 APPPATH\Controllers\Home.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$appointmentModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Home.php', 60)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 12:06:24 --> ErrorException: Undefined property: App\Controllers\Home::$appointmentModel
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 60.
+ 1 APPPATH\Controllers\Home.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$appointmentModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Home.php', 60)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2024-10-29 12:06:27 --> ErrorException: Undefined property: App\Controllers\Home::$appointmentModel
+[Method: POST, Route: Appointment/save]
+in APPPATH\Controllers\Home.php on line 60.
+ 1 APPPATH\Controllers\Home.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$appointmentModel', 'E:\\Xampp\\htdocs\\TripWizard\\app\\Controllers\\Home.php', 60)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->save()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

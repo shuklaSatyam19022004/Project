@@ -1,0 +1,248 @@
+CRITICAL - 2025-07-29 10:39:44 --> ErrorException: Trying to access array offset on value of type null
+[Method: GET, Route: service-detail/image/logo.png]
+in APPPATH\Views\home\service-detail.php on line 29.
+ 1 APPPATH\Views\home\service-detail.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Trying to access array offset on value of type null', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\home\\service-detail.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\home\\service-detail.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/service-detail', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/service-detail', [...])
+ 6 APPPATH\Controllers\Home.php(43): App\Controllers\BaseController->frontendLoad('service-detail', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->serviceDetail('image', 'logo.png')
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 11:08:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/term\index.php"
+[Method: GET, Route: admin/term]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/term\\index.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/term\\index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(65): view('admin/term\\index', [...])
+ 4 APPPATH\Controllers\Admin\Term.php(18): App\Controllers\BaseController->adminFrontendLoad('term\\index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Term->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Term))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 11:08:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "admin/term/index.php"
+[Method: GET, Route: admin/term]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 41.
+ 1 SYSTEMPATH\View\View.php(222): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('admin/term/index.php')
+ 2 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/term/index', [], true)
+ 3 APPPATH\Controllers\BaseController.php(65): view('admin/term/index', [...])
+ 4 APPPATH\Controllers\Admin\Term.php(18): App\Controllers\BaseController->adminFrontendLoad('term/index', [...])
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Term->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Term))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 11:09:08 --> ErrorException: Undefined variable $TermList
+[Method: GET, Route: admin/term]
+in APPPATH\Views\admin\term\index.php on line 49.
+ 1 APPPATH\Views\admin\term\index.php(49): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $TermList', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\term\\index.php', 49)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\term\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/term/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/term/index', [...])
+ 6 APPPATH\Controllers\Admin\Term.php(18): App\Controllers\BaseController->adminFrontendLoad('term/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Term->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Term))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 11:26:34 --> ErrorException: Undefined array key "text_1"
+[Method: GET, Route: admin/term]
+in APPPATH\Views\admin\term\index.php on line 28.
+ 1 APPPATH\Views\admin\term\index.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "text_1"', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\term\\index.php', 28)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\term\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/term/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/term/index', [...])
+ 6 APPPATH\Controllers\Admin\Term.php(18): App\Controllers\BaseController->adminFrontendLoad('term/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Term->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Term))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 11:26:48 --> ErrorException: Undefined array key "status"
+[Method: GET, Route: admin/term]
+in APPPATH\Views\admin\term\index.php on line 29.
+ 1 APPPATH\Views\admin\term\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "status"', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\term\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\term\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/term/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/term/index', [...])
+ 6 APPPATH\Controllers\Admin\Term.php(18): App\Controllers\BaseController->adminFrontendLoad('term/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Term->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Term))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 11:54:35 --> BadMethodCallException: Call to undefined method App\Models\Admin\TermModel::getTermById
+[Method: GET, Route: admin/term/edit/1]
+in SYSTEMPATH\Model.php on line 932.
+ 1 APPPATH\Controllers\Admin\Term.php(22): CodeIgniter\Model->__call('getTermById', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Term->edit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Term))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 11:55:56 --> Error: Call to undefined method CodeIgniter\Database\MySQLi\Builder::getRowArray()
+[Method: GET, Route: admin/term/edit/1]
+in APPPATH\Models\Admin\TermModel.php on line 22.
+ 1 APPPATH\Controllers\Admin\Term.php(22): App\Models\Admin\TermModel->getTermById('1')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Term->edit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Term))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 12:48:27 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: privacy-policy]
+in SYSTEMPATH\Database\BaseConnection.php on line 927.
+ 1 APPPATH\Models\HomeModel.php(106): CodeIgniter\Database\BaseConnection->table(null)
+ 2 APPPATH\Controllers\Home.php(64): App\Models\HomeModel->getPrivacy()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->privacyPolicy()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 12:48:43 --> CodeIgniter\Database\Exceptions\DatabaseException: You must set the database table to be used with your query.
+[Method: GET, Route: privacy-policy]
+in SYSTEMPATH\Database\BaseConnection.php on line 927.
+ 1 APPPATH\Models\HomeModel.php(106): CodeIgniter\Database\BaseConnection->table(null)
+ 2 APPPATH\Controllers\Home.php(64): App\Models\HomeModel->getPrivacy()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->privacyPolicy()
+ 4 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 5 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ERROR - 2025-07-29 12:49:05 --> mysqli_sql_exception: Table 'mamexs_blog.term' doesn't exist in C:\xampp\htdocs\wamexs-blog\system\Database\MySQLi\Connection.php:312
+Stack trace:
+#0 C:\xampp\htdocs\wamexs-blog\system\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\xampp\htdocs\wamexs-blog\system\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\xampp\htdocs\wamexs-blog\system\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\xampp\htdocs\wamexs-blog\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\wamexs-blog\app\Models\HomeModel.php(108): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\wamexs-blog\app\Controllers\Home.php(64): App\Models\HomeModel->getPrivacy()
+#6 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(933): App\Controllers\Home->privacyPolicy()
+#7 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\wamexs-blog\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\wamexs-blog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\wamexs-blog\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+CRITICAL - 2025-07-29 12:49:05 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'mamexs_blog.term' doesn't exist
+[Method: GET, Route: privacy-policy]
+in SYSTEMPATH\Database\BaseConnection.php on line 688.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `term`
+WHERE `type` = :type:', [...], false)
+ 2 APPPATH\Models\HomeModel.php(108): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Home.php(64): App\Models\HomeModel->getPrivacy()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->privacyPolicy()
+ 5 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 6 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 12:49:05 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'mamexs_blog.term' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 317.
+ 1 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `term`
+WHERE `type` = \'Privacy Policy\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `term`
+WHERE `type` = \'Privacy Policy\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `term`
+WHERE `type` = :type:', [...], false)
+ 4 APPPATH\Models\HomeModel.php(108): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Home.php(64): App\Models\HomeModel->getPrivacy()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->privacyPolicy()
+ 7 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 12:49:05 --> [Caused by] mysqli_sql_exception: Table 'mamexs_blog.term' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 312.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(312): mysqli->query('SELECT *
+FROM `term`
+WHERE `type` = \'Privacy Policy\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(734): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `term`
+WHERE `type` = \'Privacy Policy\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(648): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `term`
+WHERE `type` = \'Privacy Policy\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `term`
+WHERE `type` = :type:', [...], false)
+ 5 APPPATH\Models\HomeModel.php(108): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Home.php(64): App\Models\HomeModel->getPrivacy()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->privacyPolicy()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 12:51:17 --> ErrorException: Undefined variable $privacy
+[Method: GET, Route: privacy-policy]
+in APPPATH\Views\home\privacy.php on line 6.
+ 1 APPPATH\Views\home\privacy.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $privacy', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\home\\privacy.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\home\\privacy.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/privacy', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/privacy', [])
+ 6 APPPATH\Controllers\Home.php(65): App\Controllers\BaseController->frontendLoad('privacy')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->privacyPolicy()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 12:51:40 --> ErrorException: Undefined array key "contetn"
+[Method: GET, Route: privacy-policy]
+in APPPATH\Views\home\privacy.php on line 6.
+ 1 APPPATH\Views\home\privacy.php(6): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "contetn"', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\home\\privacy.php', 6)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\home\\privacy.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('home/privacy', [], true)
+ 5 APPPATH\Controllers\BaseController.php(73): view('home/privacy', [...])
+ 6 APPPATH\Controllers\Home.php(65): App\Controllers\BaseController->frontendLoad('privacy', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->privacyPolicy()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 13:19:57 --> BadMethodCallException: Call to undefined method App\Models\Admin\AdminModel::getContactById
+[Method: GET, Route: admin/contact/edit/1]
+in SYSTEMPATH\Model.php on line 932.
+ 1 APPPATH\Controllers\Admin\Login.php(98): CodeIgniter\Model->__call('getContactById', [...])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Login->contactEdit('1')
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-29 15:21:54 --> ErrorException: Undefined variable $id
+[Method: POST, Route: admin/news/save]
+in APPPATH\Controllers\Home.php on line 77.
+ 1 APPPATH\Controllers\Home.php(77): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $id', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Controllers\\Home.php', 77)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->saveNewsLetter()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

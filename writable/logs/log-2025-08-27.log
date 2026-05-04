@@ -1,0 +1,10 @@
+CRITICAL - 2025-08-27 12:13:33 --> ErrorException: Undefined variable $data
+[Method: GET, Route: contact]
+in APPPATH\Controllers\Home.php on line 201.
+ 1 APPPATH\Controllers\Home.php(201): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $data', 'C:\\xampp\\htdocs\\lovette\\app\\Controllers\\Home.php', 201)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->contactUs()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))

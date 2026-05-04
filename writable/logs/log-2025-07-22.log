@@ -1,0 +1,193 @@
+ERROR - 2025-07-22 16:08:15 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\wamexs-blog\system\Database\MySQLi\Connection.php:186
+Stack trace:
+#0 C:\xampp\htdocs\wamexs-blog\system\Database\MySQLi\Connection.php(186): mysqli->real_connect('localhost', 'root', Object(SensitiveParameterValue), 'jjm', 3306, '', 0)
+#1 C:\xampp\htdocs\wamexs-blog\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#2 C:\xampp\htdocs\wamexs-blog\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\wamexs-blog\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\xampp\htdocs\wamexs-blog\app\Models\HomeModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\wamexs-blog\app\Controllers\Home.php(18): App\Models\HomeModel->banner()
+#6 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#7 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#8 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\xampp\htdocs\wamexs-blog\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\wamexs-blog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\xampp\htdocs\wamexs-blog\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\wamexs-blog\system\Database\MySQLi\Connection.php:231
+Stack trace:
+#0 C:\xampp\htdocs\wamexs-blog\system\Database\BaseConnection.php(421): CodeIgniter\Database\MySQLi\Connection->connect(false)
+#1 C:\xampp\htdocs\wamexs-blog\system\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\wamexs-blog\system\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#3 C:\xampp\htdocs\wamexs-blog\app\Models\HomeModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\wamexs-blog\app\Controllers\Home.php(18): App\Models\HomeModel->banner()
+#5 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(933): App\Controllers\Home->index()
+#6 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#7 C:\xampp\htdocs\wamexs-blog\system\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#8 C:\xampp\htdocs\wamexs-blog\system\Boot.php(325): CodeIgniter\CodeIgniter->run()
+#9 C:\xampp\htdocs\wamexs-blog\system\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#10 C:\xampp\htdocs\wamexs-blog\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#11 {main}
+CRITICAL - 2025-07-22 16:08:15 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: /]
+in SYSTEMPATH\Database\BaseConnection.php on line 467.
+ 1 SYSTEMPATH\Database\BaseConnection.php(616): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1636): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `banner`
+WHERE `status` = :status:', [...], false)
+ 3 APPPATH\Models\HomeModel.php(31): CodeIgniter\Database\BaseBuilder->get()
+ 4 APPPATH\Controllers\Home.php(18): App\Models\HomeModel->banner()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->index()
+ 6 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 17:39:25 --> Error: Call to undefined method CodeIgniter\Router\RouteCollection::gt()
+[Method: GET, Route: admin/banner/create-banner]
+in APPPATH\Config\Routes.php on line 17.
+ 1 SYSTEMPATH\Router\RouteCollection.php(340): require()
+ 2 SYSTEMPATH\CodeIgniter.php(823): CodeIgniter\Router\RouteCollection->loadRoutes()
+ 3 SYSTEMPATH\CodeIgniter.php(457): CodeIgniter\CodeIgniter->tryToRouteIt(null)
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 19:06:14 --> ErrorException: Undefined property: App\Controllers\Admin\Category::$CategoryModel
+[Method: GET, Route: admin/blog-category]
+in APPPATH\Controllers\Admin\Category.php on line 12.
+ 1 APPPATH\Controllers\Admin\Category.php(12): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Admin\\Category::$CategoryModel', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Controllers\\Admin\\Category.php', 12)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->index()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 19:09:00 --> ErrorException: Undefined variable $bannerList
+[Method: GET, Route: admin/blog-category]
+in APPPATH\Views\admin\category\index.php on line 29.
+ 1 APPPATH\Views\admin\category\index.php(29): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $bannerList', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\category\\index.php', 29)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\category\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/category/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/category/index', [])
+ 6 APPPATH\Controllers\Admin\Category.php(18): App\Controllers\BaseController->adminFrontendLoad('category/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 19:10:35 --> ErrorException: Undefined variable $blogCategoryList
+[Method: GET, Route: admin/blog-category]
+in APPPATH\Views\admin\category\index.php on line 30.
+ 1 APPPATH\Views\admin\category\index.php(30): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $blogCategoryList', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\category\\index.php', 30)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\category\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/category/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/category/index', [])
+ 6 APPPATH\Controllers\Admin\Category.php(18): App\Controllers\BaseController->adminFrontendLoad('category/index')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 19:11:06 --> ErrorException: Undefined variable $bannerList
+[Method: GET, Route: admin/blog-category]
+in APPPATH\Views\admin\category\index.php on line 55.
+ 1 APPPATH\Views\admin\category\index.php(55): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $bannerList', 'C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\category\\index.php', 55)
+ 2 SYSTEMPATH\View\View.php(234): include('C:\\xampp\\htdocs\\wamexs-blog\\app\\Views\\admin\\category\\index.php')
+ 3 SYSTEMPATH\View\View.php(237): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1171): CodeIgniter\View\View->render('admin/category/index', [], true)
+ 5 APPPATH\Controllers\BaseController.php(65): view('admin/category/index', [...])
+ 6 APPPATH\Controllers\Admin\Category.php(18): App\Controllers\BaseController->adminFrontendLoad('category/index', [...])
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->index()
+ 8 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 9 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 19:22:02 --> Error: Call to undefined method App\Controllers\Admin\Category::adminLoadForntend()
+[Method: GET, Route: admin/blog-category/create]
+in APPPATH\Controllers\Admin\Category.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 19:22:41 --> Error: Call to undefined method App\Controllers\Admin\Category::adminForntendLoad()
+[Method: GET, Route: admin/blog-category/create]
+in APPPATH\Controllers\Admin\Category.php on line 23.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->createCategory()
+ 2 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 3 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 20:17:26 --> ErrorException: Declaration of App\Models\Admin\CategoryModel::update($id, $data) must be compatible with CodeIgniter\Model::update($id = null, $row = null): bool
+[Method: GET, Route: admin/blog-category]
+in APPPATH\Models\Admin\CategoryModel.php on line 45.
+ 1 [internal function]: CodeIgniter\Debug\Exceptions->shutdownHandler()
+CRITICAL - 2025-07-22 20:18:07 --> ArgumentCountError: Too few arguments to function App\Models\Admin\CategoryModel::checkCategoryById(), 1 passed in C:\xampp\htdocs\wamexs-blog\app\Controllers\Admin\Category.php on line 53 and exactly 2 expected
+[Method: POST, Route: admin/blog-category/update]
+in APPPATH\Models\Admin\CategoryModel.php on line 37.
+ 1 APPPATH\Controllers\Admin\Category.php(53): App\Models\Admin\CategoryModel->checkCategoryById('marketingg')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 20:18:09 --> ArgumentCountError: Too few arguments to function App\Models\Admin\CategoryModel::checkCategoryById(), 1 passed in C:\xampp\htdocs\wamexs-blog\app\Controllers\Admin\Category.php on line 53 and exactly 2 expected
+[Method: POST, Route: admin/blog-category/update]
+in APPPATH\Models\Admin\CategoryModel.php on line 37.
+ 1 APPPATH\Controllers\Admin\Category.php(53): App\Models\Admin\CategoryModel->checkCategoryById('marketingg')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 20:20:45 --> ArgumentCountError: Too few arguments to function App\Models\Admin\CategoryModel::checkCategoryById(), 1 passed in C:\xampp\htdocs\wamexs-blog\app\Controllers\Admin\Category.php on line 54 and exactly 2 expected
+[Method: POST, Route: admin/blog-category/update]
+in APPPATH\Models\Admin\CategoryModel.php on line 37.
+ 1 APPPATH\Controllers\Admin\Category.php(54): App\Models\Admin\CategoryModel->checkCategoryById('marketingg')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 20:21:52 --> ArgumentCountError: Too few arguments to function App\Models\Admin\CategoryModel::checkCategoryById(), 1 passed in C:\xampp\htdocs\wamexs-blog\app\Controllers\Admin\Category.php on line 53 and exactly 2 expected
+[Method: POST, Route: admin/blog-category/update]
+in APPPATH\Models\Admin\CategoryModel.php on line 37.
+ 1 APPPATH\Controllers\Admin\Category.php(53): App\Models\Admin\CategoryModel->checkCategoryById('marketing')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 20:22:49 --> ArgumentCountError: Too few arguments to function App\Models\Admin\CategoryModel::checkCategoryById(), 1 passed in C:\xampp\htdocs\wamexs-blog\app\Controllers\Admin\Category.php on line 53 and exactly 2 expected
+[Method: POST, Route: admin/blog-category/update]
+in APPPATH\Models\Admin\CategoryModel.php on line 37.
+ 1 APPPATH\Controllers\Admin\Category.php(53): App\Models\Admin\CategoryModel->checkCategoryById('marketing')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2025-07-22 20:26:22 --> ArgumentCountError: Too few arguments to function App\Models\Admin\CategoryModel::checkCategoryById(), 1 passed in C:\xampp\htdocs\wamexs-blog\app\Controllers\Admin\Category.php on line 52 and exactly 2 expected
+[Method: POST, Route: admin/blog-category/update]
+in APPPATH\Models\Admin\CategoryModel.php on line 37.
+ 1 APPPATH\Controllers\Admin\Category.php(52): App\Models\Admin\CategoryModel->checkCategoryById('marketingg')
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Admin\Category->update()
+ 3 SYSTEMPATH\CodeIgniter.php(509): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Admin\Category))
+ 4 SYSTEMPATH\CodeIgniter.php(355): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(325): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(67): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(56): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
