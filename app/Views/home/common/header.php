@@ -1,3 +1,7 @@
+<?php 
+$getContact = getContact();
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -6,7 +10,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home - Digital Marketing Agency</title>
     <link rel="stylesheet" href="<?= base_url('assets/home/css/style.css') ?>">
-    <link rel="icon" href="<?= base_url('assets/home/image/favicon.ico') ?>" type="image/x-icon">
+    <link rel="icon" href="<?= base_url('assets/home/image/brand-logo.png') ?>" type="image/x-icon">
 </head>
 <body>
     <base href="<?=base_url();?>" id="siteUrl">
@@ -34,18 +38,25 @@
                         <a class="nav-link" aria-current="page" href="<?=base_url();?>about">About</a>
                     </li>
                   <li class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle"
-                    href="<?=base_url();?>services"
-                    id="servicesDropdown"
-                    role="button"
-                    data-bs-toggle="dropdown"
-                    aria-expanded="false">
+                    <a class="nav-link dropdown-toggle" href="<?=base_url('services')?>" id="servicesDropdown" role="button" aria-expanded="false">
                         Services <i class="fa-solid fa-angle-down accent-color"></i>
                     </a>
                     <ul class="dropdown-menu">
                         <?php if(!empty($headerServices)): ?>
-                            <?php foreach($headerServices as $svc): ?>
-                            <li><a class="dropdown-item" href="<?=base_url('service-details/'.$svc['slug'])?>"><?=esc($svc['title'])?></a></li>
+                            <?php foreach($headerServices as $cat): ?>
+                                <?php if(empty($cat['services'])) continue; ?>
+                               <li class="dropdown-submenu position-relative">
+    <a class="dropdown-item submenu-toggle" href="javascript:void(0)">
+        <?=esc($cat['name'])?>
+        <i class="fa-solid fa-angle-right ms-auto"></i>
+    </a>
+
+    <ul class="dropdown-menu submenu">
+                                        <?php foreach($cat['services'] as $svc): ?>
+                                        <li><a class="dropdown-item" href="<?=base_url('service-details/'.$svc['slug'])?>"><?=esc($svc['title'])?></a></li>
+                                        <?php endforeach; ?>
+                                    </ul>
+                                </li>
                             <?php endforeach; ?>
                         <?php else: ?>
                             <li><a class="dropdown-item" href="<?=base_url('services')?>">Our Services</a></li>
@@ -53,40 +64,16 @@
                     </ul>
                 </li>
 
-                    <!-- <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Pages <i class="fa-solid fa-angle-down accent-color"></i>
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="case_studies.html">Case Studies</a></li>
-                            <li><a class="dropdown-item" href="team.html">Our Team</a></li>
-                            <li><a class="dropdown-item" href="partnership.html">Partnership</a></li>
-                            <li><a class="dropdown-item" href="pricing.html">Princing Plan</a></li>
-                            <li><a class="dropdown-item" href="testimonial.html">Testimonial</a></li>
-                            <li><a class="dropdown-item" href="faq.html">FAQs</a></li>
-                            <li><a class="dropdown-item" href="404_page.html">Error 404</a></li>
-                        </ul>
-                    </li>
-                    <li class="nav-item dropdown">
-                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
-                            aria-expanded="false">
-                            Archive <i class="fa-solid fa-angle-down accent-color"></i>
-                        </a>
-                        <ul class="dropdown-menu">
-                            <li><a class="dropdown-item" href="blog.html">Blog</a></li>
-                            <li><a class="dropdown-item" href="single_post.html">Single Post</a></li>
-                        </ul>
-                    </li> -->
-                    <li class="nav-item">
+                  
+                    <!-- <li class="nav-item">
                         <a class="nav-link" aria-current="page" href="<?=base_url();?>portfolio">Portfolio</a>
-                    </li>
+                    </li> -->
                      <li class="nav-item">
                         <a class="nav-link" aria-current="page" href="<?=base_url();?>faqs">Faqs</a>
 </li>
-                     <li class="nav-item">
-                        <a class="nav-link" aria-current="page" href="<?=base_url();?>blogs">Blogs</a>
-                    </li>
+                     <!-- <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="</?=base_url();?>blogs">Blogs</a>
+                    </li> -->
                     <li class="nav-item">
                         <a class="nav-link" href="<?=base_url();?>contact">Contact</a>
                     </li>
@@ -102,7 +89,7 @@
                     <div class="icon-circle">
                         <i class="fa-solid fa-phone-volume"></i>
                     </div>
-                    <h6>+1 (62) 987 7543</h6>
+                    <h6><?=esc($getContact['phone']) ?></h6>
                 </div>
             </div>
         </div>
@@ -110,8 +97,82 @@
 </div>
     </header>
     <!-- Header Section End  -->
-<script>
-document.getElementById('servicesDropdown').addEventListener('click', function(e) {
-    window.location.href = this.href;
-});
-</script>
+<style>
+/* Level 1: show dropdown on hover */
+.navbar .nav-item.dropdown:hover > .dropdown-menu { display: block; }
+.navbar .nav-item.dropdown > .dropdown-menu { margin-top: 0; }
+
+/* Level 2: submenu positioning & hover */
+.dropdown-submenu { position: relative; }
+.dropdown-submenu > .dropdown-submenu-menu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    min-width: 200px;
+    z-index: 9999;
+}
+.dropdown-submenu:hover > .dropdown-submenu-menu { display: block; }
+.dropdown-submenu > a .fa-angle-right { float: right; margin-top: 3px; }
+
+/* Main dropdown open on hover */
+.nav-item.dropdown:hover > .dropdown-menu {
+    display: block;
+}
+
+/* Main dropdown */
+.dropdown-menu {
+    background: #111;
+    border: none;
+    border-radius: 14px;
+    padding: 10px 0;
+    min-width: 230px;
+}
+
+/* Items */
+.dropdown-item {
+    color: #fff;
+    padding: 12px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.dropdown-item:hover {
+    background: #1f1f1f;
+    color: red;
+}
+
+/* Submenu parent */
+.dropdown-submenu {
+    position: relative;
+}
+
+/* Submenu hidden */
+.dropdown-submenu .submenu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    margin-left: 6px;
+    background: #111;
+    border-radius: 14px;
+    min-width: 220px;
+    padding: 10px 0;
+    z-index: 99999;
+}
+
+/* SHOW submenu */
+.dropdown-submenu:hover > .submenu {
+    display: block;
+}
+
+/* IMPORTANT FIX */
+.navbar,
+.navbar-collapse,
+.navbar-container,
+.dropdown-menu {
+    overflow: visible !important;
+}
+</style>
+

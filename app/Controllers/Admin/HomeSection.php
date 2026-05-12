@@ -9,12 +9,12 @@ class HomeSection extends BaseController
 {
     protected HomeSectionModel $model;
 
-    // Map section slugs to DB tables and display names
     private array $sections = [
+        'service_categories' => ['table' => 'service_categories', 'label' => 'Service Categories', 'fields' => ['name','slug','sort_order','status']],
+        'services'      => ['table' => 'services',      'label' => 'Services',        'fields' => ['category_id','title','slug','icon','banner_image','short_desc','overview','included_items','why_choose_title','why_choose_desc','why_choose_points','how_we_work','benefits','faq_items','cta_headline','cta_paragraph','cta_button','meta_title','meta_description','sort_order','status']],
         'banner'        => ['table' => 'banner',        'label' => 'Banner',          'fields' => ['title','subtitle','description','video_url','btn_text','btn_url','status']],
         'about'         => ['table' => 'manage_about',  'label' => 'About',           'fields' => ['title','description','image','experience','status']],
         'whychooseus'   => ['table' => 'whychooseus',   'label' => 'Why Choose Us',   'fields' => ['title','description','icon','image','sort_order','status']],
-        'services'      => ['table' => 'services',      'label' => 'Services',        'fields' => ['title','description','icon','slug','sort_order','status']],
         'testimonials'  => ['table' => 'testimonial',   'label' => 'Testimonials',    'fields' => ['name','designation','review','image','rating','status']],
         'process'       => ['table' => 'process_steps', 'label' => 'Process Steps',   'fields' => ['step_number','title','description','icon','sort_order','status']],
         'partners'      => ['table' => 'partners',      'label' => 'Partners',        'fields' => ['name','logo','url','sort_order','status']],
@@ -22,21 +22,23 @@ class HomeSection extends BaseController
         'portfolio'     => ['table' => 'portfolio',     'label' => 'Portfolio',       'fields' => ['title','category','description','image','sort_order','status']],
         'faqs'          => ['table' => 'faq',           'label' => 'FAQs',            'fields' => ['question','answer','type','status']],
         'contact'       => ['table' => 'contact_us',    'label' => 'Contact Info',    'fields' => ['phone','email','address','description','map_embed']],
+        'legal_pages'   => ['table' => 'legal_pages',   'label' => 'Legal Pages',     'fields' => ['type','title','content','status']],
     ];
 
-    // Image-upload fields per section
     private array $imageFields = [
-        'about'        => ['image'],
-        'whychooseus'  => ['image'],
-        'testimonials' => ['image'],
-        'partners'     => ['logo'],
-        'blogs'        => ['image'],
-        'services'     => ['icon'],
-        'process'      => ['icon'],
-        'portfolio'    => ['image'],
-        'banner'       => [],
-        'faqs'         => [],
-        'contact'      => [],
+        'service_categories' => [],
+        'services'      => ['icon','banner_image'],
+        'about'         => ['image'],
+        'whychooseus'   => ['image'],
+        'testimonials'  => ['image'],
+        'partners'      => ['logo'],
+        'blogs'         => ['image'],
+        'process'       => ['icon'],
+        'portfolio'     => ['image'],
+        'banner'        => [],
+        'faqs'          => [],
+        'contact'       => [],
+        'legal_pages'   => [],
     ];
 
     public function __construct()
@@ -49,10 +51,21 @@ class HomeSection extends BaseController
         if (!isset($this->sections[$section])) return redirect()->to('admin/dashboard');
 
         $cfg  = $this->sections[$section];
+        $rows = $this->model->getAll($cfg['table']);
+
+        // For services list: attach category name
+        if ($section === 'services') {
+            $cats = $this->model->getAll('service_categories');
+            $catMap = array_column($cats, 'name', 'id');
+            foreach ($rows as &$row) {
+                $row['category_name'] = $catMap[$row['category_id']] ?? '-';
+            }
+        }
+
         $data = [
             'section'      => $section,
             'sectionLabel' => $cfg['label'],
-            'rows'         => $this->model->getAll($cfg['table']),
+            'rows'         => $rows,
             'fields'       => $cfg['fields'],
         ];
         return $this->adminFrontendLoad('home_sections/list', $data);
@@ -68,6 +81,7 @@ class HomeSection extends BaseController
             'sectionLabel' => $cfg['label'],
             'fields'       => $cfg['fields'],
             'row'          => null,
+            'categories'   => $section === 'services' ? $this->model->getAll('service_categories') : [],
         ];
         return $this->adminFrontendLoad('home_sections/form', $data);
     }
@@ -92,6 +106,7 @@ class HomeSection extends BaseController
             'sectionLabel' => $cfg['label'],
             'fields'       => $cfg['fields'],
             'row'          => $this->model->getById($cfg['table'], $id),
+            'categories'   => $section === 'services' ? $this->model->getAll('service_categories') : [],
         ];
         return $this->adminFrontendLoad('home_sections/form', $data);
     }
@@ -124,10 +139,9 @@ class HomeSection extends BaseController
         return redirect()->to("admin/sections/{$section}")->with('success', 'Status updated.');
     }
 
-    // Build data array from POST + file uploads
     private function buildData(string $section, array $fields, int $editId = 0): array
     {
-        $data = [];
+        $data      = [];
         $imgFields = $this->imageFields[$section] ?? [];
 
         foreach ($fields as $field) {
@@ -138,8 +152,7 @@ class HomeSection extends BaseController
                     $file->move(FCPATH . 'assets/uploads/', $newName);
                     $data[$field] = 'assets/uploads/' . $newName;
                 } elseif ($editId) {
-                    // Keep existing value on edit
-                    $existing = $this->model->getById($this->sections[$section]['table'], $editId);
+                    $existing     = $this->model->getById($this->sections[$section]['table'], $editId);
                     $data[$field] = $existing[$field] ?? '';
                 }
             } else {

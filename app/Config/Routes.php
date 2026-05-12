@@ -39,6 +39,9 @@ $routes->get('contact','Home::contact');
 $routes->post('contact/submit','Home::submitContact');
 $routes->get('testimonials','Home::testimonial');
 $routes->get('thank-you','Home::thankYou');
+$routes->get('services/(:segment)','Home::servicesByCategory/$1');
+$routes->get('terms-conditions','Home::termsConditions');
+$routes->get('privacy-policy','Home::privacyPolicy');
 
 
 

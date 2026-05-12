@@ -12,3 +12,11 @@ function pageTitle($id)
     $result = $builder->get();
     return $result->getRowArray();
 }
+
+function getContact()
+{
+    $db = \Config\Database::connect();
+    $builder = $db->table('contact_us');
+    $result = $builder->get();
+    return $result->getRowArray();
+}

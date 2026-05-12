@@ -1,3 +1,7 @@
+ <?php 
+ $getContact = getContact();
+ ?>
+ 
  <!-- Section Footer -->
     <footer>
         <div class="section-footer">
@@ -11,9 +15,9 @@
                                 <div class="logo-container-footer">
                                     <img src="<?=base_url('assets/home/image/marko-logo.png')?>" alt="Logo" class="site-logo img-fluid">
                                 </div>
-                                <h4>Driving Digital Growth with Innovation & Strategy</h4>
+                                <h4>Where Bold Strategy Meets Smart Innovation.</h4>
                                 <p>
-                                    Lorem ipsum dolor si consectetur adipiscing elit ut elit tellus luctus nec ullamcorper mattis pulvinar dapibus leo.
+                                    <?=$getContact['description'] ?? 'Default description'?>
                                 </p>
                             </div>
                         </div>
@@ -23,8 +27,8 @@
                                 <ul class="footer-list">
                                     <li><a href="<?=base_url('about')?>">About Us</a></li>
                                     <li><a href="<?=base_url('service')?>">Service</a></li>
-                                    <li><a href="<?=base_url('portfolio')?>">Portfolio</a></li>
-                                    <li><a href="<?=base_url('blogs')?>">Blog</a></li>
+                                    <!-- <li><a href="</?=base_url('portfolio')?>">Portfolio</a></li>
+                                    <li><a href="</?=base_url('blogs')?>">Blog</a></li> -->
                                     <li><a href="<?=base_url('blogs')?>">Faqs</a></li>
                                     <li><a href="<?=base_url('testimonials')?>">Testimonials</a></li>
                                     <li><a href="<?=base_url('contact')?>">Contact Us</a></li>
@@ -35,11 +39,13 @@
                             <div class="footer-services-container">
                                 <h5>Services</h5>
                                 <ul class="footer-list">
-                                    <li><a href="<?=base_url('service-details')?>">Website Development</a></li>
-                                    <li><a href="<?=base_url('service-details')?>">SEO </a></li>
-                                    <li><a href="<?=base_url('service-details')?>">SMO</a></li>
-                                    <li><a href="<?=base_url('service-details')?>">Logo Designing</a></li>
-                                    <li><a href="<?=base_url('service-details')?>">Graphic Designing</a></li>
+                                    <?php
+                                    $db = \Config\Database::connect();
+                                    $footerCats = $db->table('service_categories')->where('status',1)->orderBy('sort_order','ASC')->get()->getResultArray();
+                                    foreach($footerCats as $fc):
+                                    ?>
+                                    <li><a href="<?=base_url('services/'.$fc['slug'])?>"><?=esc($fc['name'])?></a></li>
+                                    <?php endforeach; ?>
                                 </ul>
                             </div>
                         </div>
@@ -47,9 +53,9 @@
                             <div class="footer-contact-container">
                                 <h5>Contact Info</h5>
                                 <ul class="contact-list">
-                                    <li>hello@markoagency.com</li>
-                                    <li>+1 234 567 890</li>
-                                    <li>123 Digital Street, New York, USA</li>
+                                    <li><?=$getContact['email']?></li>
+                                    <li><?=$getContact['phone']?></li>
+                                    <li><?=$getContact['address']?></li>
                                 </ul>
                                 <div class="d-flex flex-column gspace-1">
                                     <h5>Social Media</h5>
@@ -86,8 +92,8 @@
                         © 2025  All Rights Reserved. Designed and Developed by Brandoxis.
                     </span>
                     <div class="d-flex flex-row gspace-2">
-                    <a href="#" class="legal-link">Terms & Conditions</a>
-                    <a href="#" class="legal-link">Privacy Policy</a>
+                    <a href="<?=base_url('terms-conditions')?>" class="legal-link">Terms & Conditions</a>
+                    <a href="<?=base_url('privacy-policy')?>" class="legal-link">Privacy Policy</a>
                 </div>
                 </div>
                 <div class="footer-spacer"></div>
@@ -107,5 +113,4 @@
     <script src="<?= base_url('assets/home/js/video_embedded.js') ?>"></script>
 </body>
 
-<!-- Mirrored from html.foxcreation.net/index.html by HTTrack Website Copier/3.x [XR&CO'2014], Thu, 23 Apr 2026 15:34:43 GMT -->
 </html>

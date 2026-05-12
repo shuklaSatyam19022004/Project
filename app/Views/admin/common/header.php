@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <title>Admin Panel || Aloe</title>
-    <link href="<?=base_url();?>assets/admin-logo/wamexs.logo.png" rel="icon">
+    <title>Admin Panel || BrandOxis</title>
+    <link href="<?=base_url();?>assets/home/image/brand-logo.png" rel="icon">
     <base href="<?php echo base_url();?>" id="siteUrl"/>
     <meta http-equiv="content-type" content="text/html; charset=utf-8" />
     <link rel="stylesheet" href="<?php echo base_url();?>assets/admin/css/simple-line-icons.css">
@@ -47,11 +47,11 @@
       <nav class="navbar default-layout-navbar col-lg-12 col-12 p-0 fixed-top d-flex flex-row">
         <div class="navbar-brand-wrapper d-flex align-items-center">
 <a class="navbar-brand brand-logo" href="<?= base_url('admin'); ?>">
-  <img src="<?= base_url(''); ?>" alt="Wamexs Logo" style="height: 40px;">
-</a>          <a class="navbar-brand brand-logo-mini" href="">ALOE</a>
+  <img src="<?= base_url('assets/home/image/brand-logo.png'); ?>" alt="BrandOxis Logo" style="height: 40px;">
+</a>          <a class="navbar-brand brand-logo-mini" href="">BrandOxis</a>
         </div>
         <div class="navbar-menu-wrapper d-flex align-items-center flex-grow-1">
-          <h5 class="mb-0 font-weight-medium d-none d-lg-flex">Welcome To Aloe Dashboard!</h5>
+          <h5 class="mb-0 font-weight-medium d-none d-lg-flex">Welcome To BrandOxis Dashboard!</h5>
           <ul class="navbar-nav navbar-nav-right ml-auto">
             
             <li class="nav-item dropdown d-none d-xl-inline-flex user-dropdown">
@@ -77,12 +77,7 @@
           <ul class="nav">
             <li class="nav-item nav-profile">
               <a href="" class="nav-link">
-                <!-- <div class="profile-image">
-                  <img class="img-xs rounded-circle" src="</?php echo base_url();?>assets/admin/images/demo-user.png" alt="profile image">
-                </div> -->
-                <!-- <div class="text-wrapper">
-                  <p class="profile-name"></?=session('adminname')?></p>
-                </div> -->
+           
               </a>
             </li>
         <li class="nav-item">
@@ -92,25 +87,22 @@
   </a>
 </li>
 <li class="nav-item">
-<!-- 
-  <a class="nav-link" data-toggle="collapse" href="#homeSections" aria-expanded="false">
-    <span class="menu-title">Homepage Sections</span>
-    <i class="fa fa-home menu-icon"></i>
-    <i class="menu-arrow"></i>
-  </a> -->
+
   <div class="" id="">
     <ul class="nav flex-column sub-menu">
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/banner')?>">Banner</a></li>
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/about')?>">About</a></li>
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/whychooseus')?>">Why Choose Us</a></li>
+      <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/service_categories')?>">Service Categories</a></li>
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/services')?>">Services</a></li>
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/testimonials')?>">Testimonials</a></li>
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/process')?>">Process Steps</a></li>
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/partners')?>">Partners</a></li>
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/blogs')?>">Blogs</a></li>
-      <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/portfolio')?>">Portfolio</a></li>
+      <!-- <li class="nav-item"><a class="nav-link" href="</?=base_url('admin/sections/portfolio')?>">Portfolio</a></li> -->
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/faqs')?>">FAQs</a></li>
       <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/contact')?>">Contact Info</a></li>
+      <li class="nav-item"><a class="nav-link" href="<?=base_url('admin/sections/legal_pages')?>">Legal Pages</a></li>
     </ul>
   </div>
 </li>

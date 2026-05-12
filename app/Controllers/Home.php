@@ -15,7 +15,7 @@ class Home extends BaseController
     // Shared data needed on every page (header dropdown)
     private function baseData(): array
     {
-        return ['headerServices' => $this->homeModel->serviceList()];
+        return ['headerServices' => $this->homeModel->getServicesGroupedByCategory()];
     }
 
     public function index()
@@ -44,16 +44,16 @@ class Home extends BaseController
     public function services()
     {
         $data = $this->baseData();
-        $data['services'] = $this->homeModel->serviceList();
+        $data['categories'] = $this->homeModel->getServicesGroupedByCategory();
         return $this->frontendInnerLoad('services', $data);
     }
 
     public function serviceDetails($slug = null)
     {
         $data = $this->baseData();
-        $data['service']  = $slug ? $this->homeModel->getServiceByslug($slug) : null;
-        $data['services'] = $this->homeModel->serviceList();
-        $data['faqs']     = $this->homeModel->getFaqList();
+        $data['service']    = $slug ? $this->homeModel->getServiceByslug($slug) : null;
+        $data['categories'] = $this->homeModel->getServicesGroupedByCategory();
+        $data['faqs']       = $this->homeModel->getFaqList();
         return $this->frontendInnerLoad('service-details', $data);
     }
 
@@ -117,5 +117,28 @@ class Home extends BaseController
     public function thankYou()
     {
         return $this->frontendInnerLoad('thank-you', $this->baseData());
+    }
+
+    public function servicesByCategory($catSlug)
+    {
+        $data   = $this->baseData();
+        $result = $this->homeModel->getServicesByCategorySlug($catSlug);
+        $data['category'] = $result['category'];
+        $data['services'] = $result['services'];
+        return $this->frontendInnerLoad('services-category', $data);
+    }
+
+    public function termsConditions()
+    {
+        $data         = $this->baseData();
+        $data['page'] = $this->homeModel->getLegalPage('terms');
+        return $this->frontendInnerLoad('legal', $data);
+    }
+
+    public function privacyPolicy()
+    {
+        $data         = $this->baseData();
+        $data['page'] = $this->homeModel->getLegalPage('privacy');
+        return $this->frontendInnerLoad('legal', $data);
     }
 }

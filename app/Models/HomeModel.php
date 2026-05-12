@@ -118,17 +118,56 @@ public function getTestimonialData(){
 // }
 
 public function getServiceByslug($slug){
-  return $this->db->table('services')
-  ->where('slug',$slug)
-  ->get()
-  ->getRowArray();
+  return $this->db->table('services s')
+  ->select('s.*, c.name as category_name, c.slug as category_slug')
+  ->join('service_categories c', 'c.id = s.category_id', 'left')
+  ->where('s.slug', $slug)
+  ->get()->getRowArray();
 }
 
 public function serviceList(){
-  return  $this->db->table('services')
-  ->where('status','1')
-  ->get()
-  ->getResultArray();
+  return $this->db->table('services')
+  ->where('status', 1)
+  ->orderBy('sort_order', 'ASC')
+  ->get()->getResultArray();
+}
+
+public function getServiceCategories(){
+  return $this->db->table('service_categories')
+  ->where('status', 1)
+  ->orderBy('sort_order', 'ASC')
+  ->get()->getResultArray();
+}
+
+public function getServicesGroupedByCategory(){
+  $categories = $this->getServiceCategories();
+  foreach($categories as &$cat){
+    $cat['services'] = $this->db->table('services')
+    ->where('category_id', $cat['id'])
+    ->where('status', 1)
+    ->orderBy('sort_order', 'ASC')
+    ->get()->getResultArray();
+  }
+  return $categories;
+}
+
+public function getServicesByCategorySlug($catSlug){
+  $cat = $this->db->table('service_categories')
+  ->where('slug', $catSlug)->where('status',1)
+  ->get()->getRowArray();
+  if(!$cat) return ['category'=>null,'services'=>[]];
+  $services = $this->db->table('services')
+  ->where('category_id', $cat['id'])->where('status',1)
+  ->orderBy('sort_order','ASC')
+  ->get()->getResultArray();
+  return ['category'=>$cat,'services'=>$services];
+}
+
+public function getLegalPage(string $type): ?array
+{
+  return $this->db->table('legal_pages')
+  ->where('type', $type)->where('status',1)
+  ->get()->getRowArray() ?: null;
 }
 // public function getTeamData(){
 //   return $this->db->table('our_team')
